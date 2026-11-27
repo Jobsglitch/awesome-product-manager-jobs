@@ -1,0 +1,139 @@
+{
+  "repo": "awesome-product-manager-jobs",
+  "title": "Awesome product manager jobs with posted pay",
+  "intro": "Product manager roles, from PM to head of product and VP, where the employer states the pay, taken from companies' own career pages and rebuilt every day. Closed roles drop off.",
+  "days": 30,
+  "pages_per_query": 4,
+  "params": {
+    "has_salary": true
+  },
+  "queries": [
+    {
+      "q": "product manager"
+    },
+    {
+      "q": "head of product"
+    },
+    {
+      "q": "director of product management"
+    }
+  ],
+  "title_match": [
+    [
+      "\\b(product manager|product management|product owner|product lead|head of product|chief product officer|cpo|vp,? product|vice president,? product|director,? product|group product manager|product director)\\b"
+    ]
+  ],
+  "title_exclude": [
+    "\\b(intern|internship|student|apprentice)\\b",
+    "\\b(marketing|sales|operations|ops|support|customer|specialist|analyst|engineer|engineering manager|designer|design|legal|merchandis\\w*|buyer|category|account|accounts|project manager|program manager|training|implementation|pricing|brand)\\b",
+    "\\b(nurse|clinical|pharmac\\w*|manufacturing|quality|plant|warehouse)\\b",
+    "\\bproduct (development|field|strategy|design)\\b"
+  ],
+  "max_per_company": 3,
+  "max_rows": 250,
+  "min_rows": 25,
+  "method": [
+    "Jobs come straight from employers' own hiring systems (Greenhouse, Lever, Ashby, Workday and others), collected by [JobsGlitch](https://jobsglitch.com).",
+    "A role is listed only when the employer states the pay. Nothing here is estimated.",
+    "A role is listed only if it was still open on the employer's page at the last check. Closed roles drop off at the next daily rebuild.",
+    "Each company gets at most three rows, newest first, so one large employer cannot fill the list.",
+    "Job boards, staffing agencies and other middlemen are left out.",
+    "\"Apply\" goes to the employer's own page. \"Check my fit\" opens the same job on JobsGlitch.",
+    "Locations are read automatically and can be wrong; the employer's page is the authority."
+  ],
+  "yearly_pay_bounds": {
+    "USD": [
+      30000,
+      1500000
+    ],
+    "CAD": [
+      30000,
+      1500000
+    ],
+    "AUD": [
+      30000,
+      1500000
+    ],
+    "EUR": [
+      20000,
+      1000000
+    ],
+    "GBP": [
+      20000,
+      1000000
+    ],
+    "CHF": [
+      30000,
+      1000000
+    ],
+    "INR": [
+      300000,
+      50000000
+    ],
+    "PLN": [
+      40000,
+      2000000
+    ],
+    "CZK": [
+      300000,
+      20000000
+    ],
+    "SEK": [
+      200000,
+      5000000
+    ],
+    "NOK": [
+      200000,
+      5000000
+    ],
+    "DKK": [
+      200000,
+      5000000
+    ]
+  },
+  "company_exclude": [
+    "^jobgether$",
+    "^huzzle$",
+    "^weekday( ai)?$",
+    "^mindrift$",
+    "^aisles & abroad$",
+    "^gotham enterprises",
+    "^bluelight consulting$",
+    "^clients blackbox",
+    "^kruger nearshore",
+    "^hudson manpower$",
+    "^omegahires$",
+    "^right search$",
+    "^ashby jobs$",
+    "^jobs? ",
+    "recruit",
+    "staffing",
+    "manpower",
+    "headhunt",
+    "talent (solutions|partners|acquisition)",
+    "placement",
+    "hires$",
+    "\\bjobs$",
+    "\\bcareers$",
+    "^ewor( gmbh)?$",
+    "^mercier consultancy",
+    "^tsmg$",
+    "^d2b$",
+    "^infuse$",
+    "^leland$",
+    "^taxtalente",
+    "^syms strategic",
+    "^destination$",
+    "^globe life ao$",
+    "^house buyers of america$",
+    "^lilt \\(production\\)$",
+    "^hone health medical roles$",
+    "^meridial$",
+    "^anyone ai$",
+    "^salesdraft",
+    "^signalfire$",
+    "^silver\\.dev$",
+    "^fortune brands innovations$",
+    "^clera$"
+  ]
+}
