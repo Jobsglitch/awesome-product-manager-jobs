@@ -1,7 +1,1104 @@
 {
   "list": "awesome-product-manager-jobs",
-  "generated_at": "2026-11-24T18:45:45+00:00",
+  "generated_at": "2026-11-28T06:33:33+00:00",
   "jobs": [
+    {
+      "id": "6b0a6d176f603161040c6cc9",
+      "company": "Hopper",
+      "title": "Senior Product Manager, Offers & Loyalty Partnerships",
+      "locations": [
+        "Toronto - Remote"
+      ],
+      "countries": [
+        "Canada"
+      ],
+      "remote_friendly": true,
+      "salary": {
+        "annual_min": null,
+        "annual_max": null,
+        "currency": "CAD",
+        "band": "200k+",
+        "min": 299000.0,
+        "max": 380000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-11-28T00:04:16.505",
+      "last_checked_at": "2026-11-28T05:56:39.132",
+      "apply_url": "https://jobs.ashbyhq.com/hopper/cce128ff-1f74-43cc-98e2-2410eea1f5b4",
+      "job_url": "https://jobsglitch.com/jobs/6b0a6d176f603161040c6cc9",
+      "source": "ashby"
+    },
+    {
+      "id": "6b09de4aea6c3bd1261b4d83",
+      "company": "Jerry.ai",
+      "title": "Senior Product Manager, Retention (5M to 50M users)",
+      "locations": [
+        "San Francisco Bay Area",
+        "Chicago, Illinois",
+        "Boston, Massachusetts",
+        "Austin, Texas",
+        "New York",
+        "New York, New York"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": true,
+      "salary": {
+        "annual_min": 160000,
+        "annual_max": 210000,
+        "currency": "USD",
+        "band": "150k-200k",
+        "min": 160000.0,
+        "max": 210000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-11-27T18:03:32.113",
+      "last_checked_at": "2026-11-27T19:47:22.689",
+      "apply_url": "https://jobs.ashbyhq.com/Jerry.ai/96f0201b-6403-4318-a47c-81e59a7f0c6c",
+      "job_url": "https://jobsglitch.com/jobs/6b09de4aea6c3bd1261b4d83",
+      "source": "ashby"
+    },
+    {
+      "id": "6b09de4aea6c3bd1261b4d82",
+      "company": "Jerry.ai",
+      "title": "Senior Product Manager, New Products (0-1)",
+      "locations": [
+        "Remote"
+      ],
+      "countries": [],
+      "remote_friendly": true,
+      "salary": {
+        "annual_min": 160000,
+        "annual_max": 210000,
+        "currency": "USD",
+        "band": "150k-200k",
+        "min": 160000.0,
+        "max": 210000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-11-27T18:03:15.035",
+      "last_checked_at": "2026-11-27T19:47:22.689",
+      "apply_url": "https://jobs.ashbyhq.com/Jerry.ai/d4f0c966-9af6-43eb-8b9c-96f4a6665ad3",
+      "job_url": "https://jobsglitch.com/jobs/6b09de4aea6c3bd1261b4d82",
+      "source": "ashby"
+    },
+    {
+      "id": "6b09de4aea6c3bd1261b4d7c",
+      "company": "Jerry.ai",
+      "title": "Senior Product Manager (2x YC founder mentorship)",
+      "locations": [
+        "Palo Alto, California",
+        "Chicago, Illinois",
+        "Boston, Massachusetts",
+        "Houston, Texas",
+        "Denver, Colorado",
+        "New York",
+        "San Francisco Bay Area",
+        "New York, New York"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": true,
+      "salary": {
+        "annual_min": 160000,
+        "annual_max": 210000,
+        "currency": "USD",
+        "band": "150k-200k",
+        "min": 160000.0,
+        "max": 210000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-11-27T18:02:38.236",
+      "last_checked_at": "2026-11-27T19:47:22.689",
+      "apply_url": "https://jobs.ashbyhq.com/Jerry.ai/d982b917-b232-4585-8944-eeac11f946ed",
+      "job_url": "https://jobsglitch.com/jobs/6b09de4aea6c3bd1261b4d7c",
+      "source": "ashby"
+    },
+    {
+      "id": "6b09faf0ea6c3bd1262088c9",
+      "company": "n8n",
+      "title": "Group Product Manager - AI Experience",
+      "locations": [
+        "Germany",
+        "Bosnia",
+        "Norway",
+        "Estonia",
+        "Netherlands",
+        "Hungary",
+        "Portugal",
+        "Poland",
+        "Austria",
+        "Finland",
+        "Albania",
+        "Ireland",
+        "Bulgaria",
+        "Denmark",
+        "Belgium",
+        "Czech Republic",
+        "United Kingdom",
+        "Croatia",
+        "Spain",
+        "Greece"
+      ],
+      "countries": [
+        "Germany",
+        "Bosnia And Herzegovina",
+        "Norway",
+        "Estonia",
+        "The Netherlands",
+        "Hungary",
+        "Portugal",
+        "Poland",
+        "Austria",
+        "Finland"
+      ],
+      "remote_friendly": true,
+      "salary": {
+        "annual_min": null,
+        "annual_max": null,
+        "currency": "EUR",
+        "band": "100k-150k",
+        "min": 124500.0,
+        "max": 196900.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-11-27T16:42:03.065",
+      "last_checked_at": "2026-11-27T21:49:36.392",
+      "apply_url": "https://jobs.ashbyhq.com/n8n/e59937c7-8c6b-4023-83df-7f755accf6f7",
+      "job_url": "https://jobsglitch.com/jobs/6b09faf0ea6c3bd1262088c9",
+      "source": "ashby"
+    },
+    {
+      "id": "6b09a939ea6c3bd12611a565",
+      "company": "Branch Financial, LLC",
+      "title": "Insurance Product Manager",
+      "locations": [
+        "United States - Remote"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": true,
+      "salary": {
+        "annual_min": 77700,
+        "annual_max": 111000,
+        "currency": "USD",
+        "band": "75k-100k",
+        "min": 77700.0,
+        "max": 111000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-11-27T15:20:27.839",
+      "last_checked_at": "2026-11-28T04:31:07.723",
+      "apply_url": "https://jobs.ashbyhq.com/BranchInsurance/6be411b2-fc2f-4a27-b213-9b38986aebd9",
+      "job_url": "https://jobsglitch.com/jobs/6b09a939ea6c3bd12611a565",
+      "source": "ashby"
+    },
+    {
+      "id": "6b09e315ea6c3bd1261c2b44",
+      "company": "Bloomreach",
+      "title": "Staff Product Manager",
+      "locations": [
+        "Slovakia"
+      ],
+      "countries": [
+        "Slovakia"
+      ],
+      "remote_friendly": null,
+      "salary": {
+        "annual_min": null,
+        "annual_max": null,
+        "currency": "EUR",
+        "band": "30k-50k",
+        "min": 49000.0,
+        "max": 61000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-11-27T15:14:42.000",
+      "last_checked_at": "2026-11-27T20:07:49.718",
+      "apply_url": "https://job-boards.greenhouse.io/bloomreach/jobs/8420774",
+      "job_url": "https://jobsglitch.com/jobs/6b09e315ea6c3bd1261c2b44",
+      "source": "greenhouse"
+    },
+    {
+      "id": "6b09e315ea6c3bd1261c2b48",
+      "company": "Bloomreach",
+      "title": "Staff Product Manager",
+      "locations": [
+        "Czechia"
+      ],
+      "countries": [
+        "Czechia"
+      ],
+      "remote_friendly": null,
+      "salary": {
+        "annual_min": null,
+        "annual_max": null,
+        "currency": "CZK",
+        "band": "200k+",
+        "min": 1510000.0,
+        "max": 1900000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-11-27T15:14:06.000",
+      "last_checked_at": "2026-11-27T20:07:49.718",
+      "apply_url": "https://job-boards.greenhouse.io/bloomreach/jobs/8420773",
+      "job_url": "https://jobsglitch.com/jobs/6b09e315ea6c3bd1261c2b48",
+      "source": "greenhouse"
+    },
+    {
+      "id": "6b097500338217d7eab39767",
+      "company": "MetaMask",
+      "title": "Staff Product Manager, Core UX",
+      "locations": [
+        "United States - Remote, EMEA - Remote"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": true,
+      "salary": {
+        "annual_min": 156000,
+        "annual_max": 244000,
+        "currency": "USD",
+        "band": "150k-200k",
+        "min": 156000.0,
+        "max": 244000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-11-27T12:02:04.000",
+      "last_checked_at": "2026-11-28T06:18:39.111",
+      "apply_url": "https://job-boards.greenhouse.io/consensys/jobs/8399928",
+      "job_url": "https://jobsglitch.com/jobs/6b097500338217d7eab39767",
+      "source": "greenhouse"
+    },
+    {
+      "id": "6b08dc38a52d2379de1a2d19",
+      "company": "Hopper",
+      "title": "Growth Product Manager, HTS Media",
+      "locations": [
+        "Toronto - Remote",
+        "Ontario - Remote"
+      ],
+      "countries": [
+        "Canada"
+      ],
+      "remote_friendly": true,
+      "salary": {
+        "annual_min": null,
+        "annual_max": null,
+        "currency": "CAD",
+        "band": "200k+",
+        "min": 215000.0,
+        "max": 255000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-11-26T20:17:20.215",
+      "last_checked_at": "2026-11-28T05:56:39.132",
+      "apply_url": "https://jobs.ashbyhq.com/hopper/5c5f8b6b-ca9c-4347-85b3-fe7770723d8a",
+      "job_url": "https://jobsglitch.com/jobs/6b08dc38a52d2379de1a2d19",
+      "source": "ashby"
+    },
+    {
+      "id": "6b0856942b36dc9c12fd0139",
+      "company": "Kraken",
+      "title": "Sr Product Manager - Quantitative Growth",
+      "locations": [
+        "United States"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": true,
+      "salary": {
+        "annual_min": 110400,
+        "annual_max": 220800,
+        "currency": "USD",
+        "band": "100k-150k",
+        "min": 110400.0,
+        "max": 220800.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-11-26T13:53:20.444",
+      "last_checked_at": "2026-11-27T21:55:56.937",
+      "apply_url": "https://jobs.ashbyhq.com/kraken.com/2153d50f-f1f4-4c0e-9a9d-ebb4755302ee",
+      "job_url": "https://jobsglitch.com/jobs/6b0856942b36dc9c12fd0139",
+      "source": "ashby"
+    },
+    {
+      "id": "6b089576023ee06405d2bed2",
+      "company": "ISCAREM HUMAN RESOURCES",
+      "title": "Industrial Product Manager",
+      "locations": [
+        "Madrid, España"
+      ],
+      "countries": [
+        "Spain"
+      ],
+      "remote_friendly": false,
+      "salary": {
+        "annual_min": null,
+        "annual_max": null,
+        "currency": "EUR",
+        "band": "30k-50k",
+        "min": 40000.0,
+        "max": 45000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-11-26T09:27:51.671",
+      "last_checked_at": "2026-11-27T09:56:59.289",
+      "apply_url": "https://join.com/companies/iscarem/16988566-industrial-product-manager",
+      "job_url": "https://jobsglitch.com/jobs/6b089576023ee06405d2bed2",
+      "source": "join_com"
+    },
+    {
+      "id": "6b0856c62b36dc9c12fd0e88",
+      "company": "Nivoda",
+      "title": "Senior Product Manager, Fulfilment",
+      "locations": [
+        "Amsterdam",
+        "NYC",
+        "London"
+      ],
+      "countries": [
+        "The Netherlands",
+        "United States",
+        "United Kingdom"
+      ],
+      "remote_friendly": true,
+      "salary": {
+        "annual_min": 180000,
+        "annual_max": 225000,
+        "currency": "USD",
+        "band": "150k-200k",
+        "min": 180000.0,
+        "max": 225000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-11-26T06:56:36.036",
+      "last_checked_at": "2026-11-27T20:27:56.806",
+      "apply_url": "https://jobs.ashbyhq.com/Nivoda/b397194f-02cd-45be-a61b-20c7f25ad5a2",
+      "job_url": "https://jobsglitch.com/jobs/6b0856c62b36dc9c12fd0e88",
+      "source": "ashby"
+    },
+    {
+      "id": "6b0856622b36dc9c12fcf572",
+      "company": "XDOF",
+      "title": "Product Manager, Evaluation",
+      "locations": [
+        "San Mateo On-site"
+      ],
+      "countries": [
+        "Philippines"
+      ],
+      "remote_friendly": false,
+      "salary": {
+        "annual_min": 180000,
+        "annual_max": 275000,
+        "currency": "USD",
+        "band": "150k-200k",
+        "min": 180000.0,
+        "max": 275000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-11-26T06:25:23.158",
+      "last_checked_at": "2026-11-27T20:25:35.409",
+      "apply_url": "https://jobs.ashbyhq.com/XDOF/47d147e4-81c2-43cb-9b8f-8e2031243f2a",
+      "job_url": "https://jobsglitch.com/jobs/6b0856622b36dc9c12fcf572",
+      "source": "ashby"
+    },
+    {
+      "id": "6b08a19d023ee06405d637f4",
+      "company": "Upfluence",
+      "title": "Product Manager, Creators, Content & Payments",
+      "locations": [
+        "Lyon, Rhône"
+      ],
+      "countries": [
+        "France"
+      ],
+      "remote_friendly": null,
+      "salary": {
+        "annual_min": null,
+        "annual_max": null,
+        "currency": "EUR",
+        "band": "30k-50k",
+        "min": 40000.0,
+        "max": 55000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-11-26T00:00:00.000",
+      "last_checked_at": "2026-11-26T21:16:13.998",
+      "apply_url": "https://upfluence.applytojob.com/apply/NScH8EAdWe/Product-Manager-Creators-Content-Payments",
+      "job_url": "https://jobsglitch.com/jobs/6b08a19d023ee06405d637f4",
+      "source": "jazzhr"
+    },
+    {
+      "id": "6b075d678ad6e6ea71c4f557",
+      "company": "Anduril Industries",
+      "title": "Product Manager, Deployed Optical Systems",
+      "locations": [
+        "Waltham, Massachusetts, United States"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": null,
+      "salary": {
+        "annual_min": 166000,
+        "annual_max": 220000,
+        "currency": "USD",
+        "band": "150k-200k",
+        "min": 166000.0,
+        "max": 220000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-11-25T20:59:42.000",
+      "last_checked_at": "2026-11-27T21:15:21.548",
+      "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5309775007?gh_jid=5309775007",
+      "job_url": "https://jobsglitch.com/jobs/6b075d678ad6e6ea71c4f557",
+      "source": "greenhouse"
+    },
+    {
+      "id": "6b07649a8ad6e6ea71c6428c",
+      "company": "Kraken",
+      "title": "Sr Product Manager - Retention",
+      "locations": [
+        "United States"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": true,
+      "salary": {
+        "annual_min": 110400,
+        "annual_max": 220800,
+        "currency": "USD",
+        "band": "100k-150k",
+        "min": 110400.0,
+        "max": 220800.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-11-25T20:31:47.935",
+      "last_checked_at": "2026-11-27T21:55:56.937",
+      "apply_url": "https://jobs.ashbyhq.com/kraken.com/d4d961c3-f4cb-4baa-a846-be3e527bd8fa",
+      "job_url": "https://jobsglitch.com/jobs/6b07649a8ad6e6ea71c6428c",
+      "source": "ashby"
+    },
+    {
+      "id": "6b074dfb8ad6e6ea71c296d1",
+      "company": "Abnormal",
+      "title": "Senior Product Manager - Cloud Email Security",
+      "locations": [
+        "Remote - USA"
+      ],
+      "countries": [
+        "Tanzania"
+      ],
+      "remote_friendly": true,
+      "salary": {
+        "annual_min": 164500,
+        "annual_max": 236500,
+        "currency": "USD",
+        "band": "150k-200k",
+        "min": 164500.0,
+        "max": 236500.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-11-25T20:20:52.000",
+      "last_checked_at": "2026-11-27T22:09:37.000",
+      "apply_url": "https://abnormal.ai/careers/jobs/8217243003?gh_jid=8217243003",
+      "job_url": "https://jobsglitch.com/jobs/6b074dfb8ad6e6ea71c296d1",
+      "source": "greenhouse"
+    },
+    {
+      "id": "6b079c148ad6e6ea71d1cdc0",
+      "company": "Cloaked",
+      "title": "Senior Product Manager, Payments and Cards",
+      "locations": [
+        "New York, NY"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": false,
+      "salary": {
+        "annual_min": 200000,
+        "annual_max": 250000,
+        "currency": "USD",
+        "band": "200k+",
+        "min": 200000.0,
+        "max": 250000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-11-25T19:01:30.480",
+      "last_checked_at": "2026-11-28T03:23:35.933",
+      "apply_url": "https://jobs.ashbyhq.com/cloaked/d8dd4f34-e0f0-44c3-9090-3a57a50d7063",
+      "job_url": "https://jobsglitch.com/jobs/6b079c148ad6e6ea71d1cdc0",
+      "source": "ashby"
+    },
+    {
+      "id": "6b076f138ad6e6ea71c8d40b",
+      "company": "EngFlow",
+      "title": "Product Manager",
+      "locations": [
+        "Colombia",
+        "Austin",
+        "New York"
+      ],
+      "countries": [
+        "Colombia",
+        "United States"
+      ],
+      "remote_friendly": null,
+      "salary": {
+        "annual_min": 42000,
+        "annual_max": 72000,
+        "currency": "USD",
+        "band": "30k-50k",
+        "min": 42000.0,
+        "max": 72000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-11-25T15:43:48.393",
+      "last_checked_at": "2026-11-27T17:40:44.002",
+      "apply_url": "https://jobs.ashbyhq.com/engflow/7f64f24c-0c28-4fde-a850-77138cfb1c60",
+      "job_url": "https://jobsglitch.com/jobs/6b076f138ad6e6ea71c8d40b",
+      "source": "ashby"
+    },
+    {
+      "id": "6b070608af399ddda2e82d14",
+      "company": "Lavendo",
+      "title": "Senior Technical Product Manager, AI-Native Mortgage Platform (Remote - US)",
+      "locations": [
+        "San Francisco",
+        "New York",
+        "Cambridge",
+        "Silver Spring",
+        "Redwood City",
+        "Denver",
+        "Atlanta",
+        "Alexandria",
+        "Newark",
+        "Las Vegas",
+        "Houston",
+        "Middletown",
+        "Boston",
+        "Baltimore",
+        "Dallas",
+        "Chicago",
+        "Washington D.C.",
+        "Seattle",
+        "Los Angeles",
+        "Charlotte",
+        "New Jersey"
+      ],
+      "countries": [
+        "United States",
+        "United Kingdom",
+        "Egypt"
+      ],
+      "remote_friendly": true,
+      "salary": {
+        "annual_min": 170000,
+        "annual_max": 250000,
+        "currency": "USD",
+        "band": "150k-200k",
+        "min": 170000.0,
+        "max": 250000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-11-25T14:31:19.327",
+      "last_checked_at": "2026-11-27T17:58:56.343",
+      "apply_url": "https://jobs.ashbyhq.com/lavendo/14b08202-8018-4e12-9c0e-5db05dc5e030",
+      "job_url": "https://jobsglitch.com/jobs/6b070608af399ddda2e82d14",
+      "source": "ashby"
+    },
+    {
+      "id": "6b06ce40af399ddda2dbf6d5",
+      "company": "Zinc",
+      "title": "Senior Product Manager",
+      "locations": [
+        "Zinc - London"
+      ],
+      "countries": [
+        "Hungary"
+      ],
+      "remote_friendly": false,
+      "salary": {
+        "annual_min": null,
+        "annual_max": null,
+        "currency": "GBP",
+        "band": "50k-75k",
+        "min": 70000.0,
+        "max": 85000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-11-25T12:02:08.250",
+      "last_checked_at": "2026-11-27T08:17:12.974",
+      "apply_url": "https://zincwork.pinpointhq.com/en/postings/eb2ed50d-8806-4401-b060-1e6a99b8f467",
+      "job_url": "https://jobsglitch.com/jobs/6b06ce40af399ddda2dbf6d5",
+      "source": "pinpoint"
+    },
+    {
+      "id": "6b06ce40af399ddda2dbf6d7",
+      "company": "Zinc",
+      "title": "Principal Product Manager",
+      "locations": [
+        "Zinc - London"
+      ],
+      "countries": [
+        "Hungary"
+      ],
+      "remote_friendly": false,
+      "salary": {
+        "annual_min": null,
+        "annual_max": null,
+        "currency": "GBP",
+        "band": "75k-100k",
+        "min": 91000.0,
+        "max": 110000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-11-25T12:02:08.250",
+      "last_checked_at": "2026-11-27T08:17:12.974",
+      "apply_url": "https://zincwork.pinpointhq.com/en/postings/b0de125f-cc57-4e98-a623-6a336d72cbf9",
+      "job_url": "https://jobsglitch.com/jobs/6b06ce40af399ddda2dbf6d7",
+      "source": "pinpoint"
+    },
+    {
+      "id": "6b06d6d3af399ddda2ddedfc",
+      "company": "Perk",
+      "title": "Senior Product Manager - Travel",
+      "locations": [
+        "Boston"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": null,
+      "salary": {
+        "annual_min": 140000,
+        "annual_max": 165000,
+        "currency": "USD",
+        "band": "100k-150k",
+        "min": 140000.0,
+        "max": 165000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-11-25T09:55:44.811",
+      "last_checked_at": "2026-11-27T20:01:44.209",
+      "apply_url": "https://jobs.ashbyhq.com/Perk/96ed0617-c90c-44c9-bc3c-918d311f1e24",
+      "job_url": "https://jobsglitch.com/jobs/6b06d6d3af399ddda2ddedfc",
+      "source": "ashby"
+    },
+    {
+      "id": "6b0887b6023ee06405cd7347",
+      "company": "Codest Ltd. Company No. 12590542, VAT number: GB363431020",
+      "title": "Senior Product Manager",
+      "locations": [
+        "Remote job",
+        "Warszawa, Mazowieckie, Poland"
+      ],
+      "countries": [
+        "France",
+        "Poland"
+      ],
+      "remote_friendly": true,
+      "salary": {
+        "annual_min": null,
+        "annual_max": null,
+        "currency": "PLN",
+        "band": "200k+",
+        "min": 276000.0,
+        "max": 300000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-11-25T08:59:11.000",
+      "last_checked_at": "2026-11-27T10:25:52.654",
+      "apply_url": "https://thecodest.recruitee.com/o/senior-product-manager-3",
+      "job_url": "https://jobsglitch.com/jobs/6b0887b6023ee06405cd7347",
+      "source": "recruitee"
+    },
+    {
+      "id": "6b06628a13303eeba9918a3e",
+      "company": "OpusClip",
+      "title": "Staff / Senior Growth Product Manager",
+      "locations": [
+        "Mountain View"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": false,
+      "salary": {
+        "annual_min": 200000,
+        "annual_max": 270000,
+        "currency": "USD",
+        "band": "200k+",
+        "min": 200000.0,
+        "max": 270000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-11-25T02:13:56.134",
+      "last_checked_at": "2026-11-27T16:06:17.926",
+      "apply_url": "https://jobs.ashbyhq.com/opusclip/17808b7b-9fab-4794-bb0c-a9ff6664982f",
+      "job_url": "https://jobsglitch.com/jobs/6b06628a13303eeba9918a3e",
+      "source": "ashby"
+    },
+    {
+      "id": "6b06628a13303eeba9918a40",
+      "company": "OpusClip",
+      "title": "Staff / Senior Growth Product Manager",
+      "locations": [
+        "Burnaby"
+      ],
+      "countries": [
+        "Canada"
+      ],
+      "remote_friendly": false,
+      "salary": {
+        "annual_min": null,
+        "annual_max": null,
+        "currency": "CAD",
+        "band": "150k-200k",
+        "min": 180000.0,
+        "max": 270000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-11-25T01:41:20.094",
+      "last_checked_at": "2026-11-27T16:06:17.926",
+      "apply_url": "https://jobs.ashbyhq.com/opusclip/4c7fe843-8159-41c7-84b0-e809b19357df",
+      "job_url": "https://jobsglitch.com/jobs/6b06628a13303eeba9918a40",
+      "source": "ashby"
+    },
+    {
+      "id": "6b06467a13303eeba98c3388",
+      "company": "Valon Tech",
+      "title": "Senior Product Manager, Product Infrastructure",
+      "locations": [
+        "New York",
+        "San Francisco"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": false,
+      "salary": {
+        "annual_min": 200000,
+        "annual_max": 235000,
+        "currency": "USD",
+        "band": "200k+",
+        "min": 200000.0,
+        "max": 235000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-11-25T01:12:21.619",
+      "last_checked_at": "2026-11-27T16:19:59.220",
+      "apply_url": "https://jobs.ashbyhq.com/Valon/8751c93c-2db5-4620-9184-83d3c234cda5",
+      "job_url": "https://jobsglitch.com/jobs/6b06467a13303eeba98c3388",
+      "source": "ashby"
+    },
+    {
+      "id": "6b062789e1f561eb4b24af6e",
+      "company": "Coinbase",
+      "title": "Senior Product Manager",
+      "locations": [
+        "Remote - USA"
+      ],
+      "countries": [
+        "Tanzania"
+      ],
+      "remote_friendly": true,
+      "salary": {
+        "annual_min": 180370,
+        "annual_max": 212175,
+        "currency": "USD",
+        "band": "150k-200k",
+        "min": 180370.0,
+        "max": 212175.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-11-25T00:03:24.000",
+      "last_checked_at": "2026-11-28T04:09:44.648",
+      "apply_url": "https://www.coinbase.com/careers/positions/8415721?gh_jid=8415721",
+      "job_url": "https://jobsglitch.com/jobs/6b062789e1f561eb4b24af6e",
+      "source": "greenhouse"
+    },
+    {
+      "id": "6b0623e3e1f561eb4b23b570",
+      "company": "StackAI",
+      "title": "Product Manager",
+      "locations": [
+        "Vancouver"
+      ],
+      "countries": [
+        "Canada"
+      ],
+      "remote_friendly": false,
+      "salary": {
+        "annual_min": null,
+        "annual_max": null,
+        "currency": "CAD",
+        "band": "150k-200k",
+        "min": 155000.0,
+        "max": 210000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-11-24T22:56:17.106",
+      "last_checked_at": "2026-11-27T15:55:56.800",
+      "apply_url": "https://jobs.ashbyhq.com/stack-ai/1470e145-7c97-457a-86fc-b41bff881fe7",
+      "job_url": "https://jobsglitch.com/jobs/6b0623e3e1f561eb4b23b570",
+      "source": "ashby"
+    },
+    {
+      "id": "6b0671b3b9a4655bbcc8a396",
+      "company": "Match Group",
+      "title": "Staff Product Manager, IRL Events Platform (6-Month Contract)",
+      "locations": [
+        "Los Angeles, California"
+      ],
+      "countries": [
+        "Nigeria"
+      ],
+      "remote_friendly": false,
+      "salary": {
+        "annual_min": 208000,
+        "annual_max": 218400,
+        "currency": "USD",
+        "band": "200k+",
+        "min": 208000.0,
+        "max": 218400.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-11-24T22:48:44.002",
+      "last_checked_at": "2026-11-28T04:07:01.088",
+      "apply_url": "https://jobs.lever.co/matchgroup/6f9a93c5-1792-4def-bb24-c5651687a8a0",
+      "job_url": "https://jobsglitch.com/jobs/6b0671b3b9a4655bbcc8a396",
+      "source": "lever"
+    },
+    {
+      "id": "6b062f8ce1f561eb4b26d989",
+      "company": "Formlabs",
+      "title": "Senior Product Manager, Hardware",
+      "locations": [
+        "Somerville, MA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": null,
+      "salary": {
+        "annual_min": 150000,
+        "annual_max": 200000,
+        "currency": "USD",
+        "band": "150k-200k",
+        "min": 150000.0,
+        "max": 200000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-11-24T21:47:36.000",
+      "last_checked_at": "2026-11-27T20:11:33.100",
+      "apply_url": "https://careers.formlabs.com/job/8415364/apply/?gh_jid=8415364",
+      "job_url": "https://jobsglitch.com/jobs/6b062f8ce1f561eb4b26d989",
+      "source": "greenhouse"
+    },
+    {
+      "id": "6b06249be1f561eb4b240a9f",
+      "company": "Fanatics Commerce",
+      "title": "Product Manager – Cart & Checkout Experience",
+      "locations": [
+        "Redwood City, CA, United States"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": null,
+      "salary": {
+        "annual_min": 145000,
+        "annual_max": 180000,
+        "currency": "USD",
+        "band": "100k-150k",
+        "min": 145000.0,
+        "max": 180000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-11-24T21:45:10.000",
+      "last_checked_at": "2026-11-28T01:19:25.179",
+      "apply_url": "https://job-boards.greenhouse.io/fanaticscommerce/jobs/4511347009",
+      "job_url": "https://jobsglitch.com/jobs/6b06249be1f561eb4b240a9f",
+      "source": "greenhouse"
+    },
+    {
+      "id": "6b062f8be1f561eb4b26d980",
+      "company": "Formlabs",
+      "title": "Head of Software Product Management",
+      "locations": [
+        "Somerville, MA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": null,
+      "salary": {
+        "annual_min": 160000,
+        "annual_max": 260000,
+        "currency": "USD",
+        "band": "150k-200k",
+        "min": 160000.0,
+        "max": 260000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-11-24T21:44:58.000",
+      "last_checked_at": "2026-11-27T20:11:33.100",
+      "apply_url": "https://careers.formlabs.com/job/8415340/apply/?gh_jid=8415340",
+      "job_url": "https://jobsglitch.com/jobs/6b062f8be1f561eb4b26d980",
+      "source": "greenhouse"
+    },
+    {
+      "id": "6b061e76e1f561eb4b21d3f5",
+      "company": "Netskope",
+      "title": "Director, Product Management, Platform Management",
+      "locations": [
+        "Santa Clara, California, United States"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": null,
+      "salary": {
+        "annual_min": 154000,
+        "annual_max": 312500,
+        "currency": "USD",
+        "band": "150k-200k",
+        "min": 154000.0,
+        "max": 312500.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-11-24T18:57:09.000",
+      "last_checked_at": "2026-11-27T20:16:23.842",
+      "apply_url": "https://www.netskope.com/company/careers/open-positions/?gh_jid=8414818",
+      "job_url": "https://jobsglitch.com/jobs/6b061e76e1f561eb4b21d3f5",
+      "source": "greenhouse"
+    },
+    {
+      "id": "6b06194de1f561eb4b201d6f",
+      "company": "Fin",
+      "title": "Associate Product Manager - Compliance",
+      "locations": [
+        "New York, NY"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": null,
+      "salary": {
+        "annual_min": 90000,
+        "annual_max": 120000,
+        "currency": "USD",
+        "band": "75k-100k",
+        "min": 90000.0,
+        "max": 120000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-11-24T18:14:33.499",
+      "last_checked_at": "2026-11-27T17:23:09.614",
+      "apply_url": "https://jobs.ashbyhq.com/fin/cfee7b88-324b-4244-8f06-f4d18d202f53",
+      "job_url": "https://jobsglitch.com/jobs/6b06194de1f561eb4b201d6f",
+      "source": "ashby"
+    },
+    {
+      "id": "6b061439e1f561eb4b1eb8dd",
+      "company": "Commure",
+      "title": "Senior Product Manager, Ambient",
+      "locations": [
+        "Mountain View, CA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": null,
+      "salary": {
+        "annual_min": 175000,
+        "annual_max": 215000,
+        "currency": "USD",
+        "band": "150k-200k",
+        "min": 175000.0,
+        "max": 215000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-11-24T17:50:39.203",
+      "last_checked_at": "2026-11-27T21:25:54.787",
+      "apply_url": "https://jobs.ashbyhq.com/Commure/230aba3f-d905-45a9-8d38-a05716e9fbbf",
+      "job_url": "https://jobsglitch.com/jobs/6b061439e1f561eb4b1eb8dd",
+      "source": "ashby"
+    },
+    {
+      "id": "6b05e986e1f561eb4b14cc35",
+      "company": "Zuora",
+      "title": "Sr Product Manager",
+      "locations": [
+        "Foster City, California, United States"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": null,
+      "salary": {
+        "annual_min": 164800,
+        "annual_max": 226600,
+        "currency": "USD",
+        "band": "150k-200k",
+        "min": 164800.0,
+        "max": 226600.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-11-24T17:10:21.000",
+      "last_checked_at": "2026-11-28T01:16:34.223",
+      "apply_url": "https://boards.greenhouse.io/zuora/jobs/8393185?gh_jid=8393185",
+      "job_url": "https://jobsglitch.com/jobs/6b05e986e1f561eb4b14cc35",
+      "source": "greenhouse"
+    },
     {
       "id": "6b05c607e1f561eb4b0a6aae",
       "company": "Allego",
@@ -24,9 +1121,63 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-24T15:24:33.000",
-      "last_checked_at": "2026-11-24T17:14:47.841",
+      "last_checked_at": "2026-11-27T11:52:09.965",
       "apply_url": "https://join.allego.eu/o/product-manager-ev-charging-stations",
       "job_url": "https://jobsglitch.com/jobs/6b05c607e1f561eb4b0a6aae",
+      "source": "recruitee"
+    },
+    {
+      "id": "6b05e5e3e1f561eb4b14145c",
+      "company": "Dotmatics",
+      "title": "Product Manager | Luma",
+      "locations": [
+        "Boston, MA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": null,
+      "salary": {
+        "annual_min": 125000,
+        "annual_max": 150000,
+        "currency": "USD",
+        "band": "100k-150k",
+        "min": 125000.0,
+        "max": 150000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-11-24T14:11:28.000",
+      "last_checked_at": "2026-11-27T20:16:08.433",
+      "apply_url": "https://www.dotmatics.com/jobs/apply?gh_jid=4752582005",
+      "job_url": "https://jobsglitch.com/jobs/6b05e5e3e1f561eb4b14145c",
+      "source": "greenhouse"
+    },
+    {
+      "id": "6b098883338217d7eab67838",
+      "company": "Hubvisory",
+      "title": "Product Manager IA & Data - HF",
+      "locations": [
+        "Paris, Île-de-France, France"
+      ],
+      "countries": [
+        "France"
+      ],
+      "remote_friendly": false,
+      "salary": {
+        "annual_min": null,
+        "annual_max": null,
+        "currency": "EUR",
+        "band": "30k-50k",
+        "min": 46000.0,
+        "max": 58000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-11-24T10:38:33.000",
+      "last_checked_at": "2026-11-27T13:41:26.059",
+      "apply_url": "https://hubvisory.recruitee.com/o/product-manager-ia-data-hf",
+      "job_url": "https://jobsglitch.com/jobs/6b098883338217d7eab67838",
       "source": "recruitee"
     },
     {
@@ -51,7 +1202,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-24T04:20:46.360",
-      "last_checked_at": "2026-11-24T09:28:25.082",
+      "last_checked_at": "2026-11-28T00:01:30.548",
       "apply_url": "https://jobs.ashbyhq.com/Brodie%20Rec%20League/b1ffdcae-098f-4155-8f81-2088a4e8b685",
       "job_url": "https://jobsglitch.com/jobs/6b0558b9e1f561eb4bfae7e0",
       "source": "ashby"
@@ -78,7 +1229,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-23T19:46:42.000",
-      "last_checked_at": "2026-11-24T13:45:11.300",
+      "last_checked_at": "2026-11-28T05:40:21.308",
       "apply_url": "https://job-boards.greenhouse.io/thetradedesk/jobs/5306802007",
       "job_url": "https://jobsglitch.com/jobs/6b04db4a535f54e954c5a011",
       "source": "greenhouse"
@@ -105,7 +1256,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-23T19:07:33.000",
-      "last_checked_at": "2026-11-24T12:58:19.475",
+      "last_checked_at": "2026-11-27T19:01:50.348",
       "apply_url": "https://job-boards.greenhouse.io/constantcontact/jobs/8384239",
       "job_url": "https://jobsglitch.com/jobs/6b04c87a535f54e954c10a44",
       "source": "greenhouse"
@@ -132,37 +1283,37 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-23T18:39:51.239",
-      "last_checked_at": "2026-11-24T12:07:51.808",
+      "last_checked_at": "2026-11-27T23:56:35.658",
       "apply_url": "https://jobs.ashbyhq.com/Perchwell/82b3a03a-eeae-4fe4-8399-f3830deda105",
       "job_url": "https://jobsglitch.com/jobs/6b04997e535f54e954b779cd",
       "source": "ashby"
     },
     {
-      "id": "6b0451f9992725a58fa50cf6",
-      "company": "Vena Solutions",
-      "title": "Product Manager",
+      "id": "6b098883338217d7eab6783a",
+      "company": "Hubvisory",
+      "title": "Product Manager F/H",
       "locations": [
-        "Canada - Remote (0002)"
+        "Paris, Île-de-France, France"
       ],
       "countries": [
-        "Canada"
+        "France"
       ],
-      "remote_friendly": true,
+      "remote_friendly": false,
       "salary": {
         "annual_min": null,
         "annual_max": null,
-        "currency": "CAD",
-        "band": "100k-150k",
-        "min": 107100.0,
-        "max": 144900.0,
+        "currency": "EUR",
+        "band": "30k-50k",
+        "min": 46000.0,
+        "max": 58000.0,
         "period": "yearly",
         "is_estimated": false
       },
-      "posted_at": "2026-11-23T14:47:20.951",
-      "last_checked_at": "2026-11-23T14:47:22.246",
-      "apply_url": "https://www.lifeatvena.com/en/postings/52226bcd-a81d-40a4-9917-271bc37fead9",
-      "job_url": "https://jobsglitch.com/jobs/6b0451f9992725a58fa50cf6",
-      "source": "pinpoint"
+      "posted_at": "2026-11-23T17:02:31.000",
+      "last_checked_at": "2026-11-27T13:41:26.059",
+      "apply_url": "https://hubvisory.recruitee.com/o/product-manager-fh-4",
+      "job_url": "https://jobsglitch.com/jobs/6b098883338217d7eab6783a",
+      "source": "recruitee"
     },
     {
       "id": "6b05a8e8e1f561eb4b044ec9",
@@ -186,7 +1337,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-23T12:58:25.432",
-      "last_checked_at": "2026-11-24T15:10:33.011",
+      "last_checked_at": "2026-11-27T20:08:13.578",
       "apply_url": "https://jobs.lever.co/smarsh/2d5ba0aa-59f0-4d19-a5bd-27e7cb15a6d6",
       "job_url": "https://jobsglitch.com/jobs/6b05a8e8e1f561eb4b044ec9",
       "source": "lever"
@@ -213,7 +1364,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-23T05:01:41.204",
-      "last_checked_at": "2026-11-24T03:54:53.267",
+      "last_checked_at": "2026-11-27T16:07:50.016",
       "apply_url": "https://jobs.ashbyhq.com/assembledhq/23f7307a-69c0-40b1-a54f-49b1f18762bb",
       "job_url": "https://jobsglitch.com/jobs/6b045ab6992725a58fa7a209",
       "source": "ashby"
@@ -240,10 +1391,37 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-23T02:06:39.254",
-      "last_checked_at": "2026-11-24T17:32:26.135",
+      "last_checked_at": "2026-11-28T03:46:59.161",
       "apply_url": "https://jobs.ashbyhq.com/airwallex/345ac70c-c7ce-452c-92e4-5c792b8c0faa",
       "job_url": "https://jobsglitch.com/jobs/6b03acca31087af55ecbcc70",
       "source": "ashby"
+    },
+    {
+      "id": "6b08a736a52d2379de0f4bfe",
+      "company": "Oklahoma Human Services",
+      "title": "Product Manager III",
+      "locations": [
+        "Oklahoma City, OK"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": null,
+      "salary": {
+        "annual_min": 95000,
+        "annual_max": 95000,
+        "currency": "USD",
+        "band": "75k-100k",
+        "min": 95000.0,
+        "max": 95000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-11-23T00:00:00.000",
+      "last_checked_at": "2026-11-26T21:40:06.526",
+      "apply_url": "https://oklahomadepartmentofhumanservices.applytojob.com/apply/rrP1Omee1m/Product-Manager-III",
+      "job_url": "https://jobsglitch.com/jobs/6b08a736a52d2379de0f4bfe",
+      "source": "jazzhr"
     },
     {
       "id": "6b02062323dcbf6f18b9fa10",
@@ -267,7 +1445,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-21T15:33:51.498",
-      "last_checked_at": "2026-11-24T09:30:24.800",
+      "last_checked_at": "2026-11-27T17:43:53.878",
       "apply_url": "https://jobs.ashbyhq.com/sandbar/c47c3c98-5bdf-4173-ae10-bc25cc9ed60e",
       "job_url": "https://jobsglitch.com/jobs/6b02062323dcbf6f18b9fa10",
       "source": "ashby"
@@ -294,7 +1472,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-21T04:19:33.760",
-      "last_checked_at": "2026-11-24T12:52:17.602",
+      "last_checked_at": "2026-11-27T16:06:17.926",
       "apply_url": "https://jobs.ashbyhq.com/opusclip/c4c13f35-a7cd-44de-ac6d-54ead646b860",
       "job_url": "https://jobsglitch.com/jobs/6b01630323dcbf6f189e5f13",
       "source": "ashby"
@@ -321,7 +1499,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-21T01:16:40.976",
-      "last_checked_at": "2026-11-24T09:24:43.223",
+      "last_checked_at": "2026-11-27T17:38:53.414",
       "apply_url": "https://jobs.ashbyhq.com/NormalComputing/b13878bb-4559-4f9f-8d02-92afcf7319d1",
       "job_url": "https://jobsglitch.com/jobs/6b0123cac626fc9d72c06623",
       "source": "ashby"
@@ -350,7 +1528,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-21T00:00:05.188",
-      "last_checked_at": "2026-11-24T03:53:23.941",
+      "last_checked_at": "2026-11-28T00:00:09.860",
       "apply_url": "https://jobs.ashbyhq.com/creatoriq/23b229ec-6c81-4f4a-951c-bd7ca7552df7",
       "job_url": "https://jobsglitch.com/jobs/6b0111c7c626fc9d72bba6fd",
       "source": "ashby"
@@ -377,7 +1555,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-20T23:45:14.806",
-      "last_checked_at": "2026-11-24T05:01:28.468",
+      "last_checked_at": "2026-11-27T23:58:09.947",
       "apply_url": "https://jobs.ashbyhq.com/exa/fd65f37b-2111-4512-bb4b-3a211d487321",
       "job_url": "https://jobsglitch.com/jobs/6b01037ac626fc9d72b8e1bd",
       "source": "ashby"
@@ -404,75 +1582,9 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-20T23:43:08.340",
-      "last_checked_at": "2026-11-24T09:09:43.369",
+      "last_checked_at": "2026-11-27T15:59:07.686",
       "apply_url": "https://jobs.ashbyhq.com/meridianlink/5ace10c9-f8aa-4b70-ba13-32d7807e3481",
       "job_url": "https://jobsglitch.com/jobs/6b00f28ec626fc9d72b55aae",
-      "source": "ashby"
-    },
-    {
-      "id": "6b00c786c626fc9d72ac4a4a",
-      "company": "Jerry.ai",
-      "title": "Senior Product Manager (2x YC founder mentorship)",
-      "locations": [
-        "Palo Alto, California",
-        "Chicago, Illinois",
-        "Boston, Massachusetts",
-        "Houston, Texas",
-        "Denver, Colorado",
-        "New York, New York",
-        "San Francisco Bay Area"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote_friendly": true,
-      "salary": {
-        "annual_min": 160000,
-        "annual_max": 210000,
-        "currency": "USD",
-        "band": "150k-200k",
-        "min": 160000.0,
-        "max": 210000.0,
-        "period": "yearly",
-        "is_estimated": false
-      },
-      "posted_at": "2026-11-20T22:12:15.910",
-      "last_checked_at": "2026-11-23T11:59:55.371",
-      "apply_url": "https://jobs.ashbyhq.com/Jerry.ai/8b1437f6-bb33-4458-a8ac-6441df02fbdb",
-      "job_url": "https://jobsglitch.com/jobs/6b00c786c626fc9d72ac4a4a",
-      "source": "ashby"
-    },
-    {
-      "id": "6b00c786c626fc9d72ac4a4b",
-      "company": "Jerry.ai",
-      "title": "Product Manager (2x YC founder mentorship)",
-      "locations": [
-        "Palo Alto, California",
-        "Chicago, Illinois",
-        "Boston, Massachusetts",
-        "Houston, Texas",
-        "Denver, Colorado",
-        "New York, New York",
-        "San Francisco Bay Area"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote_friendly": true,
-      "salary": {
-        "annual_min": 130000,
-        "annual_max": 160000,
-        "currency": "USD",
-        "band": "100k-150k",
-        "min": 130000.0,
-        "max": 160000.0,
-        "period": "yearly",
-        "is_estimated": false
-      },
-      "posted_at": "2026-11-20T22:03:31.600",
-      "last_checked_at": "2026-11-23T11:59:55.371",
-      "apply_url": "https://jobs.ashbyhq.com/Jerry.ai/62d15042-9e60-405a-a14b-5689ce1bdcf0",
-      "job_url": "https://jobsglitch.com/jobs/6b00c786c626fc9d72ac4a4b",
       "source": "ashby"
     },
     {
@@ -497,7 +1609,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-20T20:29:02.811",
-      "last_checked_at": "2026-11-24T09:09:43.369",
+      "last_checked_at": "2026-11-27T15:59:07.686",
       "apply_url": "https://jobs.ashbyhq.com/meridianlink/b7d0d877-bea3-4b39-96c4-b60e0c143b6e",
       "job_url": "https://jobsglitch.com/jobs/6b00f28ec626fc9d72b55aa9",
       "source": "ashby"
@@ -524,10 +1636,37 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-20T20:20:24.458",
-      "last_checked_at": "2026-11-24T09:09:43.369",
+      "last_checked_at": "2026-11-27T15:59:07.686",
       "apply_url": "https://jobs.ashbyhq.com/meridianlink/c245c95a-9249-4733-ae37-279cd267efb6",
       "job_url": "https://jobsglitch.com/jobs/6b00f28ec626fc9d72b55aa0",
       "source": "ashby"
+    },
+    {
+      "id": "6b0995e8338217d7eab81386",
+      "company": "OneStream",
+      "title": "Senior Product Manager",
+      "locations": [
+        "United States"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": null,
+      "salary": {
+        "annual_min": 131000,
+        "annual_max": 170000,
+        "currency": "USD",
+        "band": "100k-150k",
+        "min": 131000.0,
+        "max": 170000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-11-20T19:34:03.000",
+      "last_checked_at": "2026-11-27T14:38:32.926",
+      "apply_url": "https://job-boards.greenhouse.io/onestream/jobs/4504441009",
+      "job_url": "https://jobsglitch.com/jobs/6b0995e8338217d7eab81386",
+      "source": "greenhouse"
     },
     {
       "id": "6b00b4382253388919f8e588",
@@ -551,34 +1690,36 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-20T18:37:23.410",
-      "last_checked_at": "2026-11-23T11:43:56.729",
+      "last_checked_at": "2026-11-27T17:00:22.815",
       "apply_url": "https://jobs.ashbyhq.com/ignite-reading/aef263df-4820-44ba-b115-ccdff9b65cfb",
       "job_url": "https://jobsglitch.com/jobs/6b00b4382253388919f8e588",
       "source": "ashby"
     },
     {
-      "id": "6b00c786c626fc9d72ac4a3c",
-      "company": "Jerry.ai",
-      "title": "Senior Product Manager, New Products (0-1)",
+      "id": "6b09dc38ea6c3bd1261b0b6e",
+      "company": "Mighty Acorn Digital",
+      "title": "Senior Product Manager",
       "locations": [
-        "Remote"
+        "United States"
       ],
-      "countries": null,
+      "countries": [
+        "United States"
+      ],
       "remote_friendly": true,
       "salary": {
-        "annual_min": 160000,
-        "annual_max": 210000,
+        "annual_min": 115000,
+        "annual_max": 130000,
         "currency": "USD",
-        "band": "150k-200k",
-        "min": 160000.0,
-        "max": 210000.0,
+        "band": "100k-150k",
+        "min": 115000.0,
+        "max": 130000.0,
         "period": "yearly",
         "is_estimated": false
       },
-      "posted_at": "2026-11-20T17:34:44.828",
-      "last_checked_at": "2026-11-23T11:59:55.371",
-      "apply_url": "https://jobs.ashbyhq.com/Jerry.ai/a68af892-0237-4b46-b4a6-e24e91c695a4",
-      "job_url": "https://jobsglitch.com/jobs/6b00c786c626fc9d72ac4a3c",
+      "posted_at": "2026-11-20T14:41:45.968",
+      "last_checked_at": "2026-11-27T21:38:35.308",
+      "apply_url": "https://jobs.ashbyhq.com/mightyacorndigital/18aa6f01-0241-4556-8940-9c10dc4e9622",
+      "job_url": "https://jobsglitch.com/jobs/6b09dc38ea6c3bd1261b0b6e",
       "source": "ashby"
     },
     {
@@ -603,7 +1744,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-20T11:15:31.995",
-      "last_checked_at": "2026-11-24T08:05:29.739",
+      "last_checked_at": "2026-11-27T21:41:27.295",
       "apply_url": "https://jobs.lever.co/airalo/935b3233-4ddb-4cdc-ab38-c24576e4b93a",
       "job_url": "https://jobsglitch.com/jobs/6b048c96992725a58fb36421",
       "source": "lever"
@@ -630,7 +1771,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-20T03:13:02.335",
-      "last_checked_at": "2026-11-24T17:09:36.054",
+      "last_checked_at": "2026-11-27T16:50:20.526",
       "apply_url": "https://jobs.ashbyhq.com/criticalloop/2dbd21a1-ab0c-4ee5-bfe3-4823ffee7772",
       "job_url": "https://jobsglitch.com/jobs/6affd23547ff07450f1c2cc6",
       "source": "ashby"
@@ -657,7 +1798,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-20T02:27:47.532",
-      "last_checked_at": "2026-11-23T11:45:46.627",
+      "last_checked_at": "2026-11-28T00:32:26.545",
       "apply_url": "https://jobs.ashbyhq.com/openai/43d75302-2eef-46b6-b991-611e705f9fb1",
       "job_url": "https://jobsglitch.com/jobs/6affbaef47ff07450f167bf8",
       "source": "ashby"
@@ -684,7 +1825,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-20T02:16:38.379",
-      "last_checked_at": "2026-11-24T17:32:26.135",
+      "last_checked_at": "2026-11-28T03:46:59.161",
       "apply_url": "https://jobs.ashbyhq.com/airwallex/616eda6b-59cc-46e1-a210-2b042644b374",
       "job_url": "https://jobsglitch.com/jobs/6affb449ef67776c32edc902",
       "source": "ashby"
@@ -711,7 +1852,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-19T21:57:33.401",
-      "last_checked_at": "2026-11-23T11:48:38.594",
+      "last_checked_at": "2026-11-28T01:00:41.175",
       "apply_url": "https://jobs.ashbyhq.com/Vendelux/c65543ee-1a42-4094-8fe8-f8c542786949",
       "job_url": "https://jobsglitch.com/jobs/6affd0a347ff07450f1af237",
       "source": "ashby"
@@ -738,7 +1879,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-19T21:55:57.953",
-      "last_checked_at": "2026-11-23T11:48:38.594",
+      "last_checked_at": "2026-11-28T01:00:41.175",
       "apply_url": "https://jobs.ashbyhq.com/Vendelux/2be7562d-b4cb-4011-ab00-b03ab655323f",
       "job_url": "https://jobsglitch.com/jobs/6affd0a347ff07450f1af236",
       "source": "ashby"
@@ -765,7 +1906,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-19T21:40:24.840",
-      "last_checked_at": "2026-11-23T11:59:53.312",
+      "last_checked_at": "2026-11-28T03:39:05.963",
       "apply_url": "https://jobs.ashbyhq.com/paxos/501fcbfb-471f-4d03-ad95-0d66349ed750",
       "job_url": "https://jobsglitch.com/jobs/6aff8bcdef67776c32e491b8",
       "source": "ashby"
@@ -792,7 +1933,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-19T19:53:51.860",
-      "last_checked_at": "2026-11-20T08:44:50.783",
+      "last_checked_at": "2026-11-27T07:02:30.041",
       "apply_url": "https://impulsespace.pinpointhq.com/en/postings/57b1ff7b-af5f-41ef-870a-cc422ecc0e7d",
       "job_url": "https://jobsglitch.com/jobs/6aff53d0ace217947020c80f",
       "source": "pinpoint"
@@ -819,7 +1960,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-19T18:32:37.856",
-      "last_checked_at": "2026-11-23T11:45:46.627",
+      "last_checked_at": "2026-11-28T00:32:26.545",
       "apply_url": "https://jobs.ashbyhq.com/openai/efae0a22-24d6-4562-834c-1110c5e7677b",
       "job_url": "https://jobsglitch.com/jobs/6aff6230ace217947029a61b",
       "source": "ashby"
@@ -846,9 +1987,36 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-19T18:22:48.031",
-      "last_checked_at": "2026-11-23T00:01:48.296",
+      "last_checked_at": "2026-11-27T21:30:55.506",
       "apply_url": "https://jobs.ashbyhq.com/Inovalon/902b84be-e01d-4fe8-b73d-89b4856e3a6a",
       "job_url": "https://jobsglitch.com/jobs/6aff6238ace217947029ac91",
+      "source": "ashby"
+    },
+    {
+      "id": "6b09b21bea6c3bd126132209",
+      "company": "Cari",
+      "title": "Principal Product Manager",
+      "locations": [
+        "United States"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": true,
+      "salary": {
+        "annual_min": 200000,
+        "annual_max": 230000,
+        "currency": "USD",
+        "band": "200k+",
+        "min": 200000.0,
+        "max": 230000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-11-19T14:33:56.862",
+      "last_checked_at": "2026-11-27T16:38:52.094",
+      "apply_url": "https://jobs.ashbyhq.com/cari/f326d53e-dd1e-45af-98f3-3270e6a46e84",
+      "job_url": "https://jobsglitch.com/jobs/6b09b21bea6c3bd126132209",
       "source": "ashby"
     },
     {
@@ -873,7 +2041,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-19T14:30:38.417",
-      "last_checked_at": "2026-11-23T00:10:41.113",
+      "last_checked_at": "2026-11-27T22:19:11.962",
       "apply_url": "https://jobs.lever.co/pointclickcare/419d8aa9-e0ac-4e9d-8219-13a1126c4058",
       "job_url": "https://jobsglitch.com/jobs/6aff61a7ace217947029045a",
       "source": "lever"
@@ -900,7 +2068,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-19T03:29:15.100",
-      "last_checked_at": "2026-11-24T07:52:56.216",
+      "last_checked_at": "2026-11-27T16:13:18.797",
       "apply_url": "https://jobs.ashbyhq.com/netboxlabs/dc58961a-2dd2-42e8-a67b-32c7dbc1eb15",
       "job_url": "https://jobsglitch.com/jobs/6aff6051ace2179470272d93",
       "source": "ashby"
@@ -928,17 +2096,17 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-19T00:25:23.743",
-      "last_checked_at": "2026-11-23T11:45:46.627",
+      "last_checked_at": "2026-11-28T00:32:26.545",
       "apply_url": "https://jobs.ashbyhq.com/openai/89959eee-bd3a-4564-9c47-e4771c6c1e0f",
       "job_url": "https://jobsglitch.com/jobs/6afe5a2a8c7862e2175d8510",
       "source": "ashby"
     },
     {
-      "id": "6affffb39d40766250cc4f21",
-      "company": "FusionAuth",
-      "title": "Senior Product Manager (Hybrid, Denver Metro Preferred)",
+      "id": "6b09430826fa9ee04b22244f",
+      "company": "TalentED Advisors",
+      "title": "E3n Senior Product Manager, K-12 Application",
       "locations": [
-        "Denver, CO"
+        "Skillman, NJ"
       ],
       "countries": [
         "United States"
@@ -946,18 +2114,18 @@
       "remote_friendly": true,
       "salary": {
         "annual_min": 150000,
-        "annual_max": 180000,
+        "annual_max": 170000,
         "currency": "USD",
         "band": "150k-200k",
         "min": 150000.0,
-        "max": 180000.0,
+        "max": 170000.0,
         "period": "yearly",
         "is_estimated": false
       },
       "posted_at": "2026-11-19T00:00:00.000",
-      "last_checked_at": "2026-11-20T08:07:15.843",
-      "apply_url": "https://fusionauth.applytojob.com/apply/X2dDmx74ha/Senior-Product-Manager-Hybrid-Denver-Metro-Preferred",
-      "job_url": "https://jobsglitch.com/jobs/6affffb39d40766250cc4f21",
+      "last_checked_at": "2026-11-27T08:44:57.263",
+      "apply_url": "https://talentedadvisors.applytojob.com/apply/zRCe7hDTi3/E3n-Senior-Product-Manager-K12-Application",
+      "job_url": "https://jobsglitch.com/jobs/6b09430826fa9ee04b22244f",
       "source": "jazzhr"
     },
     {
@@ -982,9 +2150,37 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-18T23:18:55.894",
-      "last_checked_at": "2026-11-23T01:17:49.644",
+      "last_checked_at": "2026-11-27T16:18:01.788",
       "apply_url": "https://jobs.ashbyhq.com/sandboxaq/ff8deca7-dd9a-4e50-aa81-088b9842f5e2",
       "job_url": "https://jobsglitch.com/jobs/6aff601face217947026e43b",
+      "source": "ashby"
+    },
+    {
+      "id": "6b09ea6eea6c3bd1261dac19",
+      "company": "Veho",
+      "title": "Senior Product Manager - Under The Roof Tech",
+      "locations": [
+        "New York City Office",
+        "Philadelphia"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": false,
+      "salary": {
+        "annual_min": 150000,
+        "annual_max": 190000,
+        "currency": "USD",
+        "band": "150k-200k",
+        "min": 150000.0,
+        "max": 190000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-11-18T21:28:59.520",
+      "last_checked_at": "2026-11-27T22:39:17.379",
+      "apply_url": "https://jobs.ashbyhq.com/veho-tech-inc/84162a31-2a6a-4dd7-a917-db489524c102",
+      "job_url": "https://jobsglitch.com/jobs/6b09ea6eea6c3bd1261dac19",
       "source": "ashby"
     },
     {
@@ -1011,7 +2207,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-18T20:40:21.390",
-      "last_checked_at": "2026-11-24T14:46:20.300",
+      "last_checked_at": "2026-11-27T16:19:39.145",
       "apply_url": "https://jobs.ashbyhq.com/Tillster/e48a288e-277a-4c67-834a-9766a9c47ff0",
       "job_url": "https://jobsglitch.com/jobs/6afe16ad74be5ce36ec95c8b",
       "source": "ashby"
@@ -1038,7 +2234,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-18T17:23:07.685",
-      "last_checked_at": "2026-11-24T11:39:14.233",
+      "last_checked_at": "2026-11-27T19:23:31.478",
       "apply_url": "https://jobs.ashbyhq.com/cloaked/5b9f55bd-3802-4e39-850d-282bfbaa3207",
       "job_url": "https://jobsglitch.com/jobs/6afe01ac74be5ce36ec4ffa2",
       "source": "ashby"
@@ -1065,7 +2261,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-18T16:32:37.515",
-      "last_checked_at": "2026-11-23T11:43:53.475",
+      "last_checked_at": "2026-11-28T02:59:16.435",
       "apply_url": "https://jobs.ashbyhq.com/fieldguide/1af06692-6e49-4e7c-bb5c-6a060d2d8eea",
       "job_url": "https://jobsglitch.com/jobs/6afddb8374be5ce36ebd48f6",
       "source": "ashby"
@@ -1092,7 +2288,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-18T15:27:47.284",
-      "last_checked_at": "2026-11-20T12:37:28.212",
+      "last_checked_at": "2026-11-27T12:13:13.749",
       "apply_url": "https://reveleer.breezy.hr/p/403539da7f1b-director-ai-product-management",
       "job_url": "https://jobsglitch.com/jobs/6aff6922ef67776c32d6bf40",
       "source": "breezyhr"
@@ -1125,6 +2321,60 @@
       "source": "ashby"
     },
     {
+      "id": "6b09337426fa9ee04b1cd3e6",
+      "company": "Alteva RCM",
+      "title": "Senior Product Manager",
+      "locations": [
+        "Queens, New York, United States"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": null,
+      "salary": {
+        "annual_min": 150000,
+        "annual_max": 185000,
+        "currency": "USD",
+        "band": "150k-200k",
+        "min": 150000.0,
+        "max": 185000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-11-18T09:16:59.000",
+      "last_checked_at": "2026-11-27T23:54:11.092",
+      "apply_url": "https://job-boards.greenhouse.io/altevarcm/jobs/4512010009",
+      "job_url": "https://jobsglitch.com/jobs/6b09337426fa9ee04b1cd3e6",
+      "source": "greenhouse"
+    },
+    {
+      "id": "6b09337426fa9ee04b1cd3e3",
+      "company": "Alteva RCM",
+      "title": "Product Manager",
+      "locations": [
+        "Queens, New York, United States"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": null,
+      "salary": {
+        "annual_min": 125000,
+        "annual_max": 150000,
+        "currency": "USD",
+        "band": "100k-150k",
+        "min": 125000.0,
+        "max": 150000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-11-18T08:25:09.000",
+      "last_checked_at": "2026-11-27T23:54:11.092",
+      "apply_url": "https://job-boards.greenhouse.io/altevarcm/jobs/4511232009",
+      "job_url": "https://jobsglitch.com/jobs/6b09337426fa9ee04b1cd3e3",
+      "source": "greenhouse"
+    },
+    {
       "id": "6afda6304bf1892827115a34",
       "company": "Cambio AI Inc.",
       "title": "Senior Product Manager, AI",
@@ -1146,7 +2396,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-18T03:04:21.467",
-      "last_checked_at": "2026-11-24T15:10:40.752",
+      "last_checked_at": "2026-11-27T17:24:16.628",
       "apply_url": "https://jobs.ashbyhq.com/cambio/dfdb0559-954d-4539-a340-159957736ad3",
       "job_url": "https://jobsglitch.com/jobs/6afda6304bf1892827115a34",
       "source": "ashby"
@@ -1173,7 +2423,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-17T22:47:21.390",
-      "last_checked_at": "2026-11-24T10:12:40.190",
+      "last_checked_at": "2026-11-27T22:51:49.476",
       "apply_url": "https://jobs.lever.co/miteksystems-2/aacc7d39-d515-4829-a2ae-f6a4c04a3a06",
       "job_url": "https://jobsglitch.com/jobs/6afd551fb0fb8f268f91fa24",
       "source": "lever"
@@ -1200,7 +2450,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-17T22:25:25.040",
-      "last_checked_at": "2026-11-24T07:52:03.643",
+      "last_checked_at": "2026-11-27T15:55:36.996",
       "apply_url": "https://jobs.ashbyhq.com/bobyard/5e635c75-9555-4fad-9e80-14293ef417a4",
       "job_url": "https://jobsglitch.com/jobs/6afda0cc4bf1892827101000",
       "source": "ashby"
@@ -1225,7 +2475,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-17T21:34:10.766",
-      "last_checked_at": "2026-11-24T09:21:54.593",
+      "last_checked_at": "2026-11-27T17:49:16.040",
       "apply_url": "https://jobs.lever.co/sapiosciences/44bfb5c7-95e6-4539-9768-390ffa0f475f",
       "job_url": "https://jobsglitch.com/jobs/6afd87604bf18928270abae6",
       "source": "lever"
@@ -1252,7 +2502,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-17T20:05:30.467",
-      "last_checked_at": "2026-11-24T07:59:38.244",
+      "last_checked_at": "2026-11-27T17:58:56.343",
       "apply_url": "https://jobs.ashbyhq.com/lavendo/96d122f3-cf6b-4a7e-9815-c7a664a7f108",
       "job_url": "https://jobsglitch.com/jobs/6afd984b4bf18928270e8936",
       "source": "ashby"
@@ -1279,10 +2529,37 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-17T18:41:44.388",
-      "last_checked_at": "2026-11-24T09:26:03.559",
+      "last_checked_at": "2026-11-28T06:27:24.294",
       "apply_url": "https://jobs.ashbyhq.com/Float/a726f449-831c-4f98-aaaa-2920e3c5a3b8",
       "job_url": "https://jobsglitch.com/jobs/6afda7ad4bf1892827119cb0",
       "source": "ashby"
+    },
+    {
+      "id": "6b098883338217d7eab6783b",
+      "company": "Hubvisory",
+      "title": "Data & IA Product Manager - H/F",
+      "locations": [
+        "Paris, Île-de-France, France"
+      ],
+      "countries": [
+        "France"
+      ],
+      "remote_friendly": false,
+      "salary": {
+        "annual_min": null,
+        "annual_max": null,
+        "currency": "EUR",
+        "band": "30k-50k",
+        "min": 46000.0,
+        "max": 58000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-11-17T10:54:04.000",
+      "last_checked_at": "2026-11-27T13:41:26.059",
+      "apply_url": "https://hubvisory.recruitee.com/o/data-ia-product-manager-hf",
+      "job_url": "https://jobsglitch.com/jobs/6b098883338217d7eab6783b",
+      "source": "recruitee"
     },
     {
       "id": "6afd0d5ab0fb8f268f7f723e",
@@ -1306,91 +2583,10 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-17T00:00:00.000",
-      "last_checked_at": "2026-11-23T09:41:22.448",
+      "last_checked_at": "2026-11-27T02:07:21.734",
       "apply_url": "https://crisistextlineinc.applytojob.com/apply/SjuwSdtxbh/Product-Manager-New-Products-And-Services",
       "job_url": "https://jobsglitch.com/jobs/6afd0d5ab0fb8f268f7f723e",
       "source": "jazzhr"
-    },
-    {
-      "id": "6afb94b860e7e1f8762c4c2b",
-      "company": "Reimagined Parking",
-      "title": "Senior Data Product Manager",
-      "locations": [
-        "1RGHPD00_Product Development"
-      ],
-      "countries": [
-        "India"
-      ],
-      "remote_friendly": true,
-      "salary": {
-        "annual_min": 145000,
-        "annual_max": 165000,
-        "currency": "USD",
-        "band": "100k-150k",
-        "min": 145000.0,
-        "max": 165000.0,
-        "period": "yearly",
-        "is_estimated": false
-      },
-      "posted_at": "2026-11-16T23:41:44.254",
-      "last_checked_at": "2026-11-20T11:44:25.479",
-      "apply_url": "https://reimaginedcareers.pinpointhq.com/en/postings/ba660239-8bc2-4acf-9f5a-e7f760612245",
-      "job_url": "https://jobsglitch.com/jobs/6afb94b860e7e1f8762c4c2b",
-      "source": "pinpoint"
-    },
-    {
-      "id": "6afc135e60e7e1f8764e69d7",
-      "company": "Noetic",
-      "title": "Senior Staff Product Manager",
-      "locations": [
-        "Dallas"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote_friendly": false,
-      "salary": {
-        "annual_min": 220000,
-        "annual_max": 330000,
-        "currency": "USD",
-        "band": "200k+",
-        "min": 220000.0,
-        "max": 330000.0,
-        "period": "yearly",
-        "is_estimated": false
-      },
-      "posted_at": "2026-11-16T22:09:45.296",
-      "last_checked_at": "2026-11-24T15:10:50.947",
-      "apply_url": "https://jobs.ashbyhq.com/Noetic/a9650132-3fed-431a-9e92-89c7c14b20e4",
-      "job_url": "https://jobsglitch.com/jobs/6afc135e60e7e1f8764e69d7",
-      "source": "ashby"
-    },
-    {
-      "id": "6afb93da60e7e1f8762bf76c",
-      "company": "Athlete to Athlete",
-      "title": "Product Manager, Mentor-Side Marketplace",
-      "locations": [
-        "Santa Monica, CA"
-      ],
-      "countries": [
-        "Dominican Republic"
-      ],
-      "remote_friendly": false,
-      "salary": {
-        "annual_min": 130000,
-        "annual_max": 150000,
-        "currency": "USD",
-        "band": "100k-150k",
-        "min": 130000.0,
-        "max": 150000.0,
-        "period": "yearly",
-        "is_estimated": false
-      },
-      "posted_at": "2026-11-16T21:25:57.188",
-      "last_checked_at": "2026-11-24T15:51:13.617",
-      "apply_url": "https://jobs.lever.co/athletetoathlete/00690710-b829-4a12-9485-f559b7eeb083",
-      "job_url": "https://jobsglitch.com/jobs/6afb93da60e7e1f8762bf76c",
-      "source": "lever"
     },
     {
       "id": "6afba30560e7e1f87630a8ec",
@@ -1414,7 +2610,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-16T21:15:37.000",
-      "last_checked_at": "2026-11-24T17:40:59.122",
+      "last_checked_at": "2026-11-28T00:36:25.696",
       "apply_url": "https://job-boards.greenhouse.io/onetrust/jobs/8394217",
       "job_url": "https://jobsglitch.com/jobs/6afba30560e7e1f87630a8ec",
       "source": "greenhouse"
@@ -1441,7 +2637,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-16T21:11:23.000",
-      "last_checked_at": "2026-11-24T17:40:59.122",
+      "last_checked_at": "2026-11-28T00:36:25.696",
       "apply_url": "https://job-boards.greenhouse.io/onetrust/jobs/8328582",
       "job_url": "https://jobsglitch.com/jobs/6afba30560e7e1f87630a8ed",
       "source": "greenhouse"
@@ -1466,144 +2662,10 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-16T18:04:56.000",
-      "last_checked_at": "2026-11-24T01:07:24.272",
+      "last_checked_at": "2026-11-28T01:25:04.912",
       "apply_url": "https://job-boards.greenhouse.io/oportun/jobs/4754599005",
       "job_url": "https://jobsglitch.com/jobs/6afba4d860e7e1f87630f7da",
       "source": "greenhouse"
-    },
-    {
-      "id": "6afc161760e7e1f876507409",
-      "company": "SpotOn",
-      "title": "Product Manager (Owner Experiences)",
-      "locations": [
-        "Austin, TX",
-        "Chicago, IL"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote_friendly": null,
-      "salary": {
-        "annual_min": 185000,
-        "annual_max": 215000,
-        "currency": "USD",
-        "band": "150k-200k",
-        "min": 185000.0,
-        "max": 215000.0,
-        "period": "yearly",
-        "is_estimated": false
-      },
-      "posted_at": "2026-11-16T15:08:26.171",
-      "last_checked_at": "2026-11-23T01:49:50.167",
-      "apply_url": "https://jobs.ashbyhq.com/spoton/456730ec-f9fe-41a1-80b7-3f248bffee49",
-      "job_url": "https://jobsglitch.com/jobs/6afc161760e7e1f876507409",
-      "source": "ashby"
-    },
-    {
-      "id": "6afc0e4060e7e1f8764ab645",
-      "company": "Granted",
-      "title": "Agent Product Manager",
-      "locations": [
-        "New York City"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote_friendly": true,
-      "salary": {
-        "annual_min": 140000,
-        "annual_max": 180000,
-        "currency": "USD",
-        "band": "100k-150k",
-        "min": 140000.0,
-        "max": 180000.0,
-        "period": "yearly",
-        "is_estimated": false
-      },
-      "posted_at": "2026-11-16T14:29:55.300",
-      "last_checked_at": "2026-11-24T07:57:47.488",
-      "apply_url": "https://jobs.ashbyhq.com/granted/eb64360a-d70a-4403-96bf-4633c062e60f",
-      "job_url": "https://jobsglitch.com/jobs/6afc0e4060e7e1f8764ab645",
-      "source": "ashby"
-    },
-    {
-      "id": "6afaa5f964d46c1ef1039237",
-      "company": "Assort Health",
-      "title": "Product Manager, AI Agents",
-      "locations": [
-        "San Francisco"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote_friendly": true,
-      "salary": {
-        "annual_min": 150000,
-        "annual_max": 190000,
-        "currency": "USD",
-        "band": "150k-200k",
-        "min": 150000.0,
-        "max": 190000.0,
-        "period": "yearly",
-        "is_estimated": false
-      },
-      "posted_at": "2026-11-16T00:19:23.303",
-      "last_checked_at": "2026-11-24T15:23:09.509",
-      "apply_url": "https://jobs.ashbyhq.com/assorthealth/57060bfc-6c78-447f-b701-b382f9ee8ae6",
-      "job_url": "https://jobsglitch.com/jobs/6afaa5f964d46c1ef1039237",
-      "source": "ashby"
-    },
-    {
-      "id": "6afa99a964d46c1ef100c218",
-      "company": "GovWell",
-      "title": "Founding Product Manager",
-      "locations": [
-        "New York, NY"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote_friendly": null,
-      "salary": {
-        "annual_min": 165000,
-        "annual_max": 185000,
-        "currency": "USD",
-        "band": "150k-200k",
-        "min": 165000.0,
-        "max": 185000.0,
-        "period": "yearly",
-        "is_estimated": false
-      },
-      "posted_at": "2026-11-15T22:02:24.013",
-      "last_checked_at": "2026-11-16T05:50:33.554",
-      "apply_url": "https://jobs.ashbyhq.com/GovWell/f6ad24cb-b691-4fa4-85d3-cfa0aec85905",
-      "job_url": "https://jobsglitch.com/jobs/6afa99a964d46c1ef100c218",
-      "source": "ashby"
-    },
-    {
-      "id": "6afa997564d46c1ef100ba6f",
-      "company": "AutoFi",
-      "title": "Senior/Staff Product Manager - Automotive Commerce & Fintech",
-      "locations": [
-        "Remote"
-      ],
-      "countries": null,
-      "remote_friendly": true,
-      "salary": {
-        "annual_min": 150000,
-        "annual_max": 200000,
-        "currency": "USD",
-        "band": "150k-200k",
-        "min": 150000.0,
-        "max": 200000.0,
-        "period": "yearly",
-        "is_estimated": false
-      },
-      "posted_at": "2026-11-15T19:02:04.793",
-      "last_checked_at": "2026-11-24T08:28:38.671",
-      "apply_url": "https://jobs.lever.co/autofi/2753bb36-85ff-46f5-b502-49a6e8c7879a",
-      "job_url": "https://jobsglitch.com/jobs/6afa997564d46c1ef100ba6f",
-      "source": "lever"
     },
     {
       "id": "6afa8d7064d46c1ef1fee527",
@@ -1625,41 +2687,14 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-15T16:58:04.519",
-      "last_checked_at": "2026-11-24T15:38:17.452",
+      "last_checked_at": "2026-11-27T15:56:57.150",
       "apply_url": "https://jobs.ashbyhq.com/sunset/0793731f-4997-46ea-ad5e-2f4134520a1e",
       "job_url": "https://jobsglitch.com/jobs/6afa8d7064d46c1ef1fee527",
       "source": "ashby"
     },
     {
-      "id": "6afb152e4a5901cba799525c",
-      "company": "Invita Healthcare Technologies",
-      "title": "Product Manager",
-      "locations": [
-        "Baltimore, MD"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote_friendly": false,
-      "salary": {
-        "annual_min": 90000,
-        "annual_max": 100000,
-        "currency": "USD",
-        "band": "75k-100k",
-        "min": 90000.0,
-        "max": 100000.0,
-        "period": "yearly",
-        "is_estimated": false
-      },
-      "posted_at": "2026-11-13T21:56:58.480",
-      "last_checked_at": "2026-11-19T21:35:11.322",
-      "apply_url": "https://ats.rippling.com/invita-healthcare-technologies/jobs/61eebfbe-54b5-4d96-b723-06e2ea371692",
-      "job_url": "https://jobsglitch.com/jobs/6afb152e4a5901cba799525c",
-      "source": "rippling"
-    },
-    {
       "id": "6af7c0270f1db57d3c61e4fc",
-      "company": "Mission",
+      "company": "AstraZeneca",
       "title": "Director, IT Business Partner and Product Manager",
       "locations": [
         "US - Gaithersburg - MD",
@@ -1680,184 +2715,10 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-13T04:45:31.310",
-      "last_checked_at": "2026-11-17T22:50:25.729",
+      "last_checked_at": "2026-11-25T10:01:31.171",
       "apply_url": "https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/US---Gaithersburg---MD/Director--IT-Business-Partner-and-Product-Manager_R-264258",
       "job_url": "https://jobsglitch.com/jobs/6af7c0270f1db57d3c61e4fc",
       "source": "workday"
-    },
-    {
-      "id": "6afbb00860e7e1f8763481aa",
-      "company": "VitalSource Technologies",
-      "title": "Product Manager",
-      "locations": [
-        "United States"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote_friendly": true,
-      "salary": {
-        "annual_min": 100000,
-        "annual_max": 128000,
-        "currency": "USD",
-        "band": "100k-150k",
-        "min": 100000.0,
-        "max": 128000.0,
-        "period": "yearly",
-        "is_estimated": false
-      },
-      "posted_at": "2026-11-13T00:00:00.000",
-      "last_checked_at": "2026-11-17T01:38:16.713",
-      "apply_url": "https://jobs.jobvite.com/vitalsource/job/oWn6AfwJ/apply",
-      "job_url": "https://jobsglitch.com/jobs/6afbb00860e7e1f8763481aa",
-      "source": "jobvite"
-    },
-    {
-      "id": "6afb189b4a5901cba79a46e4",
-      "company": "Journal Technologies",
-      "title": "Product Manager",
-      "locations": [
-        "Los Angeles, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote_friendly": false,
-      "salary": {
-        "annual_min": 110000,
-        "annual_max": 120000,
-        "currency": "USD",
-        "band": "100k-150k",
-        "min": 110000.0,
-        "max": 120000.0,
-        "period": "yearly",
-        "is_estimated": false
-      },
-      "posted_at": "2026-11-12T16:38:56.572",
-      "last_checked_at": "2026-11-19T21:41:04.093",
-      "apply_url": "https://ats.rippling.com/journaltech/jobs/3218cfe1-6fd6-44ce-8784-5d380b7404ed",
-      "job_url": "https://jobsglitch.com/jobs/6afb189b4a5901cba79a46e4",
-      "source": "rippling"
-    },
-    {
-      "id": "6afa155888b8390c0be5b88c",
-      "company": "1003 Abbott Laboratories",
-      "title": "IT Director, Data Product Management & Governance",
-      "locations": [
-        "United States - Illinois - Waukegan"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote_friendly": null,
-      "salary": {
-        "annual_min": 149300,
-        "annual_max": 298700,
-        "currency": "USD",
-        "band": "100k-150k",
-        "min": 149300.0,
-        "max": 298700.0,
-        "period": "yearly",
-        "is_estimated": false
-      },
-      "posted_at": "2026-11-12T00:00:00.000",
-      "last_checked_at": "2026-11-16T05:30:15.667",
-      "apply_url": "https://abbott.wd5.myworkdayjobs.com/abbottcareers2/job/United-States---Illinois---Waukegan/IT-Director--Data-Product-Management---Governance_31167050",
-      "job_url": "https://jobsglitch.com/jobs/6afa155888b8390c0be5b88c",
-      "source": "workday"
-    },
-    {
-      "id": "6afb0f224a5901cba797e0fd",
-      "company": "PAR Technology",
-      "title": "Product Manager/Builder, Catering",
-      "locations": [
-        "Austin, TX",
-        "Remote - Colorado",
-        "Remote - Georgia",
-        "Remote - North Carolina",
-        "Remote Canada",
-        "Remote - Minnesota",
-        "Remote - Pennsylvania",
-        "Remote - New York",
-        "Remote - Illinois",
-        "Remote - Texas",
-        "Remote - Florida"
-      ],
-      "countries": [
-        "United States",
-        "Canada"
-      ],
-      "remote_friendly": true,
-      "salary": {
-        "annual_min": 120000,
-        "annual_max": 140000,
-        "currency": "USD",
-        "band": "100k-150k",
-        "min": 120000.0,
-        "max": 140000.0,
-        "period": "yearly",
-        "is_estimated": false
-      },
-      "posted_at": "2026-11-11T20:22:47.324",
-      "last_checked_at": "2026-11-24T09:26:23.541",
-      "apply_url": "https://jobs.ashbyhq.com/PAR%20Technology/6a0b5c63-6b5c-48b9-96f8-b1d87d720eeb",
-      "job_url": "https://jobsglitch.com/jobs/6afb0f224a5901cba797e0fd",
-      "source": "ashby"
-    },
-    {
-      "id": "6aff44b4ace21794701951fc",
-      "company": "Jushi",
-      "title": "Infused Product Manager",
-      "locations": [
-        "Lakeville, MA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote_friendly": false,
-      "salary": {
-        "annual_min": 65000,
-        "annual_max": 65000,
-        "currency": "USD",
-        "band": "50k-75k",
-        "min": 65000.0,
-        "max": 65000.0,
-        "period": "yearly",
-        "is_estimated": false
-      },
-      "posted_at": "2026-11-11T16:15:01.548",
-      "last_checked_at": "2026-11-24T14:00:49.324",
-      "apply_url": "https://jobs.lever.co/jushico/280745c7-e867-4aeb-b1fb-55b7ab577081",
-      "job_url": "https://jobsglitch.com/jobs/6aff44b4ace21794701951fc",
-      "source": "lever"
-    },
-    {
-      "id": "6afbb2cf60e7e1f876355233",
-      "company": "OSI Digital",
-      "title": "Salesforce Product Manager",
-      "locations": [
-        "Vancouver, BC",
-        "Toronto, ON"
-      ],
-      "countries": [
-        "Canada"
-      ],
-      "remote_friendly": null,
-      "salary": {
-        "annual_min": 40000,
-        "annual_max": 110000,
-        "currency": "USD",
-        "band": "30k-50k",
-        "min": 40000.0,
-        "max": 110000.0,
-        "period": "yearly",
-        "is_estimated": false
-      },
-      "posted_at": "2026-11-11T00:00:00.000",
-      "last_checked_at": "2026-11-20T09:16:23.764",
-      "apply_url": "https://osidigital.applytojob.com/apply/h7vpAnVS22/Salesforce-Product-Manager",
-      "job_url": "https://jobsglitch.com/jobs/6afbb2cf60e7e1f876355233",
-      "source": "jazzhr"
     },
     {
       "id": "6afb932460e7e1f8762bad4c",
@@ -1879,72 +2740,10 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-10T22:25:44.672",
-      "last_checked_at": "2026-11-24T10:51:51.638",
+      "last_checked_at": "2026-11-27T18:09:44.167",
       "apply_url": "https://jobs.lever.co/spotify/1a1c0754-29b1-4651-a399-3c078866b9d0",
       "job_url": "https://jobsglitch.com/jobs/6afb932460e7e1f8762bad4c",
       "source": "lever"
-    },
-    {
-      "id": "6afb0f224a5901cba797e0f0",
-      "company": "PAR Technology",
-      "title": "Product Manager, IDR",
-      "locations": [
-        "Remote - Illinois",
-        "Remote - Colorado",
-        "Remote - Georgia",
-        "Remote - North Carolina",
-        "Remote - Minnesota",
-        "Remote - Pennsylvania",
-        "Remote - New York",
-        "Remote - Texas",
-        "Remote - Florida"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote_friendly": true,
-      "salary": {
-        "annual_min": 100000,
-        "annual_max": 120000,
-        "currency": "USD",
-        "band": "100k-150k",
-        "min": 100000.0,
-        "max": 120000.0,
-        "period": "yearly",
-        "is_estimated": false
-      },
-      "posted_at": "2026-11-10T19:27:47.886",
-      "last_checked_at": "2026-11-24T09:26:23.541",
-      "apply_url": "https://jobs.ashbyhq.com/PAR%20Technology/d845af6a-7c19-4930-9230-96d92a68165c",
-      "job_url": "https://jobsglitch.com/jobs/6afb0f224a5901cba797e0f0",
-      "source": "ashby"
-    },
-    {
-      "id": "6afa0cc888b8390c0be4f061",
-      "company": "Goldman Sachs",
-      "title": "Product Management, Asset & Wealth Management, Private Wealth Management",
-      "locations": [
-        "New York, NY, United States"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote_friendly": null,
-      "salary": {
-        "annual_min": 95000,
-        "annual_max": 160000,
-        "currency": "USD",
-        "band": "75k-100k",
-        "min": 95000.0,
-        "max": 160000.0,
-        "period": "yearly",
-        "is_estimated": false
-      },
-      "posted_at": "2026-11-10T05:48:50.568",
-      "last_checked_at": "2026-11-23T13:42:39.993",
-      "apply_url": "https://higher.gs.com/roles/186256",
-      "job_url": "https://jobsglitch.com/jobs/6afa0cc888b8390c0be4f061",
-      "source": "goldman_sachs"
     },
     {
       "id": "6af2e3ea6b99b4e4b3967cba",
@@ -1970,67 +2769,66 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-06T20:16:25.000",
-      "last_checked_at": "2026-11-24T07:15:40.577",
+      "last_checked_at": "2026-11-28T01:36:36.122",
       "apply_url": "https://jobs.smartrecruiters.com/FortuneBrands/744000160293929-director-product-management-showroom",
       "job_url": "https://jobsglitch.com/jobs/6af2e3ea6b99b4e4b3967cba",
       "source": "smartrecruiters"
     },
     {
-      "id": "6af7e6540f1db57d3c6a0966",
-      "company": "FutureSearch",
-      "title": "Head of Product",
+      "id": "6af521116b99b4e4b3c29afc",
+      "company": "NVIDIA",
+      "title": "Director, Product Management – AI Networking Spectrum HW",
       "locations": [
-        "London, England, United Kingdom"
-      ],
-      "countries": [
-        "United Kingdom",
-        "United States",
-        "Germany"
-      ],
-      "remote_friendly": true,
-      "salary": {
-        "annual_min": 160000,
-        "annual_max": 240000,
-        "currency": "USD",
-        "band": "150k-200k",
-        "min": 160000.0,
-        "max": 240000.0,
-        "period": "yearly",
-        "is_estimated": false
-      },
-      "posted_at": "2026-10-29T00:00:00.000",
-      "last_checked_at": "2026-11-23T14:35:47.841",
-      "apply_url": "https://apply.workable.com/j/9B837C29E4/apply",
-      "job_url": "https://jobsglitch.com/jobs/6af7e6540f1db57d3c6a0966",
-      "source": "workable"
-    },
-    {
-      "id": "6afacc5f4a5901cba7880731",
-      "company": "ServiceNow",
-      "title": "Director, Product Management - Security and Risk Partnerships",
-      "locations": [
-        "Kirkland, Washington, United States",
-        "Santa Clara, California, United States"
+        "US, CA, Santa Clara",
+        "United States of America"
       ],
       "countries": [
         "United States"
       ],
-      "remote_friendly": true,
+      "remote_friendly": false,
       "salary": {
-        "annual_min": 221200,
-        "annual_max": 387100,
+        "annual_min": 272000,
+        "annual_max": 425500,
         "currency": "USD",
         "band": "200k+",
-        "min": 221200.0,
-        "max": 387100.0,
+        "min": 272000.0,
+        "max": 425500.0,
         "period": "yearly",
         "is_estimated": false
       },
-      "posted_at": "2026-10-27T22:24:09.112",
-      "last_checked_at": "2026-11-24T12:39:57.169",
-      "apply_url": "https://jobs.smartrecruiters.com/ServiceNow/744000158162749-director-product-management-security-and-risk-partnerships",
-      "job_url": "https://jobsglitch.com/jobs/6afacc5f4a5901cba7880731",
-      "source": "smartrecruiters"
+      "posted_at": "2026-11-02T03:35:14.889",
+      "last_checked_at": "2026-11-27T08:11:20.835",
+      "apply_url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Director--Product-Management---AI-Networking-Spectrum-X_JR2019242",
+      "job_url": "https://jobsglitch.com/jobs/6af521116b99b4e4b3c29afc",
+      "source": "workday"
+    },
+    {
+      "id": "6af521106b99b4e4b3c298a0",
+      "company": "NVIDIA",
+      "title": "Director, Product Management - Nemotron",
+      "locations": [
+        "US, CA, Santa Clara",
+        "United States of America"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": false,
+      "salary": {
+        "annual_min": 272000,
+        "annual_max": 425500,
+        "currency": "USD",
+        "band": "200k+",
+        "min": 272000.0,
+        "max": 425500.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-11-02T03:34:13.077",
+      "last_checked_at": "2026-11-27T08:11:20.835",
+      "apply_url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Director--Product-Management---Nemotron_JR2027072-2",
+      "job_url": "https://jobsglitch.com/jobs/6af521106b99b4e4b3c298a0",
+      "source": "workday"
     }
   ]
 }
