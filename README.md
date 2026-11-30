@@ -2,10 +2,14 @@
 
 Product manager roles, from PM to head of product and VP, where the employer states the pay, taken from companies' own career pages and rebuilt every day. Closed roles drop off.
 
-**77 roles at 62 companies.** Rebuilt 29 November 2026, 15:35 UTC from jobs posted in the last 30 days. Pay is per year unless marked.
+**81 roles at 66 companies.** Rebuilt 30 November 2026, 19:16 UTC from jobs posted in the last 30 days. Pay is per year unless marked.
 
 | Company | Role | Location | Pay | Posted | Links |
 |---|---|---|---|---|---|
+| amber | Product Manager (F/M/\*) | Aachen · Köln | €65k–€85k | Nov 30 | [Apply](https://jobs.ashbyhq.com/amber/385078d6-d32a-4522-bbf1-9c8d05563164) · [Check my fit](https://jobsglitch.com/jobs/6b0da0ffd0b87d811e00c1a6?utm_source=github&utm_medium=list&utm_campaign=awesome-product-manager-jobs) |
+| Nebius | Senior Product Manager, Growth | New York, United States | $224k–$261k | Nov 30 | [Apply](https://careers.nebius.com/?gh_jid=5054683101) · [Check my fit](https://jobsglitch.com/jobs/6b0d92bf48b463b85e5fad0c?utm_source=github&utm_medium=list&utm_campaign=awesome-product-manager-jobs) |
+| EGYM | Senior Product Manager — Internal Admin &amp; Tooling (m/f/d) | Munich | €80k–€95k | Nov 30 | [Apply](https://jobs.ashbyhq.com/egym/fe669a32-d45f-4eac-93ce-947244573d6b) · [Check my fit](https://jobsglitch.com/jobs/6b0dc8e354596e22c76b8fef?utm_source=github&utm_medium=list&utm_campaign=awesome-product-manager-jobs) |
+| Legora | Staff Product Manager - Growth | New York City | $286k–$386k | Nov 29 | [Apply](https://jobs.ashbyhq.com/legora/d18129f2-a51b-4569-a1c2-60b4072638b2) · [Check my fit](https://jobsglitch.com/jobs/6b0c917f109cbd87c9b735ef?utm_source=github&utm_medium=list&utm_campaign=awesome-product-manager-jobs) |
 | voize | Founding Product Manager - US Remote | New York · Remote | $170k–$200k | Nov 28 | [Apply](https://jobs.ashbyhq.com/voize/9aa32206-2cd9-4f2c-986a-dfe95220ec06) · [Check my fit](https://jobsglitch.com/jobs/6b0ae6e67b9036b43e1e3314?utm_source=github&utm_medium=list&utm_campaign=awesome-product-manager-jobs) |
 | Hopper | Senior Product Manager, Offers &amp; Loyalty Partnerships | Toronto - Remote | CA$299k–CA$380k | Nov 28 | [Apply](https://jobs.ashbyhq.com/hopper/cce128ff-1f74-43cc-98e2-2410eea1f5b4) · [Check my fit](https://jobsglitch.com/jobs/6b0a6d176f603161040c6cc9?utm_source=github&utm_medium=list&utm_campaign=awesome-product-manager-jobs) |
 | Jerry.ai | Senior Product Manager, Retention (5M to 50M users) | San Francisco Bay Area · Chicago, Illinois +3 more · Remote | $160k–$210k | Nov 27 | [Apply](https://jobs.ashbyhq.com/Jerry.ai/96f0201b-6403-4318-a47c-81e59a7f0c6c) · [Check my fit](https://jobsglitch.com/jobs/6b09de4aea6c3bd1261b4d83?utm_source=github&utm_medium=list&utm_campaign=awesome-product-manager-jobs) |
