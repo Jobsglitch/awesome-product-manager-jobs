@@ -1,7 +1,653 @@
 {
   "list": "awesome-product-manager-jobs",
-  "generated_at": "2026-12-02T02:35:19+00:00",
+  "generated_at": "2026-12-03T07:25:45+00:00",
   "jobs": [
+    {
+      "id": "6b10f1ad95371b7a831f84f8",
+      "company": "Vena Solutions",
+      "title": "Product Manager, Integrations",
+      "locations": [
+        "Canada - Remote (0002)"
+      ],
+      "countries": [
+        "Canada"
+      ],
+      "remote_friendly": true,
+      "salary": {
+        "annual_min": null,
+        "annual_max": null,
+        "currency": "CAD",
+        "band": "100k-150k",
+        "min": 107100.0,
+        "max": 144900.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-12-03T04:35:55.022",
+      "last_checked_at": "2026-12-03T04:35:58.392",
+      "apply_url": "https://www.lifeatvena.com/en/postings/6d34a795-9979-48bf-8c58-fe6431dbfb8b",
+      "job_url": "https://jobsglitch.com/jobs/6b10f1ad95371b7a831f84f8",
+      "source": "pinpoint"
+    },
+    {
+      "id": "6b10fda095371b7a8322f95f",
+      "company": "Radiant Industries",
+      "title": "Staff Data Product Manager, Data Platform",
+      "locations": [
+        "El Segundo, CA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": false,
+      "salary": {
+        "annual_min": 154500,
+        "annual_max": 256200,
+        "currency": "USD",
+        "band": "150k-200k",
+        "min": 154500.0,
+        "max": 256200.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-12-03T00:55:57.369",
+      "last_checked_at": "2026-12-03T05:26:56.410",
+      "apply_url": "https://jobs.ashbyhq.com/radiant-industries/5672d930-dae2-473d-8dfb-c28489f22899",
+      "job_url": "https://jobsglitch.com/jobs/6b10fda095371b7a8322f95f",
+      "source": "ashby"
+    },
+    {
+      "id": "6b10c29910738c20900ac10f",
+      "company": "Focus",
+      "title": "Senior Technical Product Manager (Cloud)",
+      "locations": [
+        "Remote"
+      ],
+      "countries": null,
+      "remote_friendly": true,
+      "salary": {
+        "annual_min": 135000,
+        "annual_max": 175000,
+        "currency": "USD",
+        "band": "100k-150k",
+        "min": 135000.0,
+        "max": 175000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-12-02T22:32:50.096",
+      "last_checked_at": "2026-12-03T01:15:05.643",
+      "apply_url": "https://jobs.ashbyhq.com/focus/869b46da-087d-465f-b6e6-b943c86990ed",
+      "job_url": "https://jobsglitch.com/jobs/6b10c29910738c20900ac10f",
+      "source": "ashby"
+    },
+    {
+      "id": "6b10e27d10738c209015d8dc",
+      "company": "Onebrief",
+      "title": "Senior Product Manager",
+      "locations": [
+        "United States | Remote"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": true,
+      "salary": {
+        "annual_min": 180000,
+        "annual_max": 210000,
+        "currency": "USD",
+        "band": "150k-200k",
+        "min": 180000.0,
+        "max": 210000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-12-02T22:32:11.472",
+      "last_checked_at": "2026-12-03T03:31:09.723",
+      "apply_url": "https://jobs.ashbyhq.com/onebrief/b57402f5-e29d-4d41-8c3e-15a6eadb58ad",
+      "job_url": "https://jobsglitch.com/jobs/6b10e27d10738c209015d8dc",
+      "source": "ashby"
+    },
+    {
+      "id": "6b10d5c910738c20901126d2",
+      "company": "F. Schumacher & Co.",
+      "title": "Supply Chain Product Manager",
+      "locations": [
+        "Remote",
+        "New York"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": true,
+      "salary": {
+        "annual_min": 120000,
+        "annual_max": 130000,
+        "currency": "USD",
+        "band": "100k-150k",
+        "min": 120000.0,
+        "max": 130000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-12-02T21:57:34.000",
+      "last_checked_at": "2026-12-03T02:36:57.216",
+      "apply_url": "https://job-boards.greenhouse.io/fschumacherco/jobs/5499740008",
+      "job_url": "https://jobsglitch.com/jobs/6b10d5c910738c20901126d2",
+      "source": "greenhouse"
+    },
+    {
+      "id": "6b10a41510738c209001f1d8",
+      "company": "Morgan & Morgan, P.A.",
+      "title": "Product Manager (Referrals)",
+      "locations": [
+        "Brooklyn, New York, United States"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": null,
+      "salary": {
+        "annual_min": 130000,
+        "annual_max": 150000,
+        "currency": "USD",
+        "band": "100k-150k",
+        "min": 130000.0,
+        "max": 150000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-12-02T21:22:45.000",
+      "last_checked_at": "2026-12-02T23:04:53.543",
+      "apply_url": "https://job-boards.greenhouse.io/morganmorganjobsapplynow/jobs/6278470004",
+      "job_url": "https://jobsglitch.com/jobs/6b10a41510738c209001f1d8",
+      "source": "greenhouse"
+    },
+    {
+      "id": "6b10aa7410738c209003ce78",
+      "company": "C3 AI",
+      "title": "Senior Product Manager - C3 Code",
+      "locations": [
+        "Redwood City, California, United States"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": null,
+      "salary": {
+        "annual_min": 165000,
+        "annual_max": 228000,
+        "currency": "USD",
+        "band": "150k-200k",
+        "min": 165000.0,
+        "max": 228000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-12-02T21:16:52.000",
+      "last_checked_at": "2026-12-02T23:32:04.500",
+      "apply_url": "https://c3.ai/job-description/8956852002?gh_jid=8956852002",
+      "job_url": "https://jobsglitch.com/jobs/6b10aa7410738c209003ce78",
+      "source": "greenhouse"
+    },
+    {
+      "id": "6b10ac0210738c209004317f",
+      "company": "Duolingo",
+      "title": "Senior Product Manager, Growth ML",
+      "locations": [
+        "New York, NY; Pittsburgh, PA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": null,
+      "salary": {
+        "annual_min": 182800,
+        "annual_max": 247300,
+        "currency": "USD",
+        "band": "150k-200k",
+        "min": 182800.0,
+        "max": 247300.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-12-02T19:24:15.000",
+      "last_checked_at": "2026-12-02T23:38:42.531",
+      "apply_url": "https://careers.duolingo.com/jobs/8962987002?gh_jid=8962987002",
+      "job_url": "https://jobsglitch.com/jobs/6b10ac0210738c209004317f",
+      "source": "greenhouse"
+    },
+    {
+      "id": "6b1071bfbbdea8a71e75a159",
+      "company": "Headway",
+      "title": "Staff Product Manager, AI Platform",
+      "locations": [
+        "Remote"
+      ],
+      "countries": null,
+      "remote_friendly": true,
+      "salary": {
+        "annual_min": 265000,
+        "annual_max": 331000,
+        "currency": "USD",
+        "band": "200k+",
+        "min": 265000.0,
+        "max": 331000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-12-02T19:03:09.686",
+      "last_checked_at": "2026-12-02T19:30:07.591",
+      "apply_url": "https://jobs.ashbyhq.com/headway/c5f68842-aa42-40be-b99c-0f6936a66f3a",
+      "job_url": "https://jobsglitch.com/jobs/6b1071bfbbdea8a71e75a159",
+      "source": "ashby"
+    },
+    {
+      "id": "6b109cb53446d03607347725",
+      "company": "Lightning AI",
+      "title": "Product Manager, AI Infrastructure (Managed Services)",
+      "locations": [
+        "New York, United States; San Francisco, California, United States; Seattle, Washington, United States"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": null,
+      "salary": {
+        "annual_min": 160000,
+        "annual_max": 315000,
+        "currency": "USD",
+        "band": "150k-200k",
+        "min": 160000.0,
+        "max": 315000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-12-02T18:52:00.000",
+      "last_checked_at": "2026-12-02T22:33:26.115",
+      "apply_url": "https://job-boards.greenhouse.io/lightningai/jobs/8222496003",
+      "job_url": "https://jobsglitch.com/jobs/6b109cb53446d03607347725",
+      "source": "greenhouse"
+    },
+    {
+      "id": "6b1085ccbbdea8a71e7c537b",
+      "company": "Toast",
+      "title": "Senior Product Manager, International Payments",
+      "locations": [
+        "Canada"
+      ],
+      "countries": [
+        "Canada"
+      ],
+      "remote_friendly": null,
+      "salary": {
+        "annual_min": null,
+        "annual_max": null,
+        "currency": "CAD",
+        "band": "100k-150k",
+        "min": 140000.0,
+        "max": 190000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-12-02T18:40:16.000",
+      "last_checked_at": "2026-12-02T20:55:41.803",
+      "apply_url": "https://careers.toasttab.com/jobs?gh_jid=8438510",
+      "job_url": "https://jobsglitch.com/jobs/6b1085ccbbdea8a71e7c537b",
+      "source": "greenhouse"
+    },
+    {
+      "id": "6b1085ccbbdea8a71e7c537a",
+      "company": "Toast",
+      "title": "Senior Product Manager, International Payments",
+      "locations": [
+        "Remote, US (East Coast)"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": true,
+      "salary": {
+        "annual_min": 159000,
+        "annual_max": 254000,
+        "currency": "USD",
+        "band": "150k-200k",
+        "min": 159000.0,
+        "max": 254000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-12-02T18:40:15.000",
+      "last_checked_at": "2026-12-02T20:55:41.803",
+      "apply_url": "https://careers.toasttab.com/jobs?gh_jid=8397045",
+      "job_url": "https://jobsglitch.com/jobs/6b1085ccbbdea8a71e7c537a",
+      "source": "greenhouse"
+    },
+    {
+      "id": "6b10815fbbdea8a71e7a463c",
+      "company": "OpenAI",
+      "title": "Product Manager, Ads Format",
+      "locations": [
+        "San Francisco",
+        "Mountain View"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": false,
+      "salary": {
+        "annual_min": 401000,
+        "annual_max": 510000,
+        "currency": "USD",
+        "band": "200k+",
+        "min": 401000.0,
+        "max": 510000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-12-02T18:33:14.205",
+      "last_checked_at": "2026-12-02T20:36:47.416",
+      "apply_url": "https://jobs.ashbyhq.com/openai/00fdad34-20a7-4e8c-9471-afba29ebcbc4",
+      "job_url": "https://jobsglitch.com/jobs/6b10815fbbdea8a71e7a463c",
+      "source": "ashby"
+    },
+    {
+      "id": "6b1094f13446d03607315d18",
+      "company": "Navan",
+      "title": "Staff Product Manager, Navan Events",
+      "locations": [
+        "New York, NY",
+        "Palo Alto, CA or San Francisco, CA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": null,
+      "salary": {
+        "annual_min": 133575,
+        "annual_max": 296900,
+        "currency": "USD",
+        "band": "100k-150k",
+        "min": 133575.0,
+        "max": 296900.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-12-02T18:10:44.000",
+      "last_checked_at": "2026-12-02T22:00:17.904",
+      "apply_url": "https://navan.com/careers/openings?gh_jid=8435697",
+      "job_url": "https://jobsglitch.com/jobs/6b1094f13446d03607315d18",
+      "source": "greenhouse"
+    },
+    {
+      "id": "6b106a531445b104df000a8e",
+      "company": "Datadog",
+      "title": "Product Manager II, Open Telemetry",
+      "locations": [
+        "New York, USA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": null,
+      "salary": {
+        "annual_min": 156000,
+        "annual_max": 200000,
+        "currency": "USD",
+        "band": "150k-200k",
+        "min": 156000.0,
+        "max": 200000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-12-02T17:48:35.000",
+      "last_checked_at": "2026-12-02T18:58:28.413",
+      "apply_url": "https://careers.datadoghq.com/detail/8438412/?gh_jid=8438412",
+      "job_url": "https://jobsglitch.com/jobs/6b106a531445b104df000a8e",
+      "source": "greenhouse"
+    },
+    {
+      "id": "6b1097c93446d0360732378b",
+      "company": "Dropbox",
+      "title": "Senior Product Manager, Web Experience",
+      "locations": [
+        "Remote - US: Select locations"
+      ],
+      "countries": [
+        "Germany"
+      ],
+      "remote_friendly": true,
+      "salary": {
+        "annual_min": 138500,
+        "annual_max": 187300,
+        "currency": "USD",
+        "band": "100k-150k",
+        "min": 138500.0,
+        "max": 187300.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-12-02T17:10:55.000",
+      "last_checked_at": "2026-12-02T22:12:25.777",
+      "apply_url": "https://jobs.dropbox.com/listing/8430062?gh_jid=8430062",
+      "job_url": "https://jobsglitch.com/jobs/6b1097c93446d0360732378b",
+      "source": "greenhouse"
+    },
+    {
+      "id": "6b1053481445b104dff94547",
+      "company": "Hubvisory",
+      "title": "Product Manager Junior - H/F",
+      "locations": [
+        "Paris, Île-de-France, France"
+      ],
+      "countries": [
+        "France"
+      ],
+      "remote_friendly": false,
+      "salary": {
+        "annual_min": null,
+        "annual_max": null,
+        "currency": "EUR",
+        "band": "30k-50k",
+        "min": 40000.0,
+        "max": 46000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-12-02T16:52:07.000",
+      "last_checked_at": "2026-12-03T05:20:20.282",
+      "apply_url": "https://hubvisory.recruitee.com/o/product-manager-junior-hf",
+      "job_url": "https://jobsglitch.com/jobs/6b1053481445b104dff94547",
+      "source": "recruitee"
+    },
+    {
+      "id": "6b1048e31445b104dff5cdbe",
+      "company": "Fanatics Collectibles",
+      "title": "Associate Product Manager - Trading Cards",
+      "locations": [
+        "New York, NY, United States"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": null,
+      "salary": {
+        "annual_min": 70000,
+        "annual_max": 84000,
+        "currency": "USD",
+        "band": "50k-75k",
+        "min": 70000.0,
+        "max": 84000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-12-02T15:31:11.000",
+      "last_checked_at": "2026-12-02T16:35:52.070",
+      "apply_url": "https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4525896009",
+      "job_url": "https://jobsglitch.com/jobs/6b1048e31445b104dff5cdbe",
+      "source": "greenhouse"
+    },
+    {
+      "id": "6b10c13d10738c20900a5443",
+      "company": "Hello Lemon GmbH",
+      "title": "Product Manager Swine & Ruminant (m/w/d)",
+      "locations": [
+        "Düsseldorf, Deutschland"
+      ],
+      "countries": [
+        "Germany"
+      ],
+      "remote_friendly": false,
+      "salary": {
+        "annual_min": null,
+        "annual_max": null,
+        "currency": "EUR",
+        "band": "50k-75k",
+        "min": 60000.0,
+        "max": 85000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-12-02T12:46:35.558",
+      "last_checked_at": "2026-12-03T01:09:18.034",
+      "apply_url": "https://join.com/companies/hello-lemoncom/17007064-product-manager-swine-und-ruminant-m-w-d",
+      "job_url": "https://jobsglitch.com/jobs/6b10c13d10738c20900a5443",
+      "source": "join_com"
+    },
+    {
+      "id": "6b0fc042cd9baf68ca31f3f5",
+      "company": "MongoDB",
+      "title": "Product Manager, Tax and Treasury Systems",
+      "locations": [
+        "United States"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": null,
+      "salary": {
+        "annual_min": 106000,
+        "annual_max": 209000,
+        "currency": "USD",
+        "band": "100k-150k",
+        "min": 106000.0,
+        "max": 209000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-12-02T06:44:16.000",
+      "last_checked_at": "2026-12-02T18:54:37.198",
+      "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=8395643",
+      "job_url": "https://jobsglitch.com/jobs/6b0fc042cd9baf68ca31f3f5",
+      "source": "greenhouse"
+    },
+    {
+      "id": "6b0fbf31cd9baf68ca319468",
+      "company": "League Inc.",
+      "title": "Senior Product Manager, Provider Experience (Future Opportunity)",
+      "locations": [
+        "Canada"
+      ],
+      "countries": [
+        "Canada"
+      ],
+      "remote_friendly": null,
+      "salary": {
+        "annual_min": null,
+        "annual_max": null,
+        "currency": "CAD",
+        "band": "100k-150k",
+        "min": 143000.0,
+        "max": 174800.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-12-02T03:42:54.000",
+      "last_checked_at": "2026-12-03T02:41:06.845",
+      "apply_url": "https://job-boards.greenhouse.io/leagueinc/jobs/6277098004",
+      "job_url": "https://jobsglitch.com/jobs/6b0fbf31cd9baf68ca319468",
+      "source": "greenhouse"
+    },
+    {
+      "id": "6b0fdff01445b104dfd31bda",
+      "company": "Kovo",
+      "title": "Product Manager - New Vertical (ex-founder or ex-private equity)",
+      "locations": [
+        "Austin, TX",
+        "United States"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": false,
+      "salary": {
+        "annual_min": 180000,
+        "annual_max": 270000,
+        "currency": "USD",
+        "band": "150k-200k",
+        "min": 180000.0,
+        "max": 270000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-12-02T03:34:21.628",
+      "last_checked_at": "2026-12-02T22:38:15.573",
+      "apply_url": "https://jobs.ashbyhq.com/kovo/4f30811d-30d8-4b4b-9c73-c12f1bdf7416",
+      "job_url": "https://jobsglitch.com/jobs/6b0fdff01445b104dfd31bda",
+      "source": "ashby"
+    },
+    {
+      "id": "6b0f8648cd9baf68ca1f5ff0",
+      "company": "Outreach",
+      "title": "Senior Product Manager, Conversation Intelligence",
+      "locations": [
+        "Seattle, WA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": false,
+      "salary": {
+        "annual_min": 165000,
+        "annual_max": 225000,
+        "currency": "USD",
+        "band": "150k-200k",
+        "min": 165000.0,
+        "max": 225000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-12-02T01:59:58.284",
+      "last_checked_at": "2026-12-03T02:47:10.142",
+      "apply_url": "https://jobs.lever.co/outreach/f1269ea2-0b24-43bb-b3ac-dce85cb0e993",
+      "job_url": "https://jobsglitch.com/jobs/6b0f8648cd9baf68ca1f5ff0",
+      "source": "lever"
+    },
+    {
+      "id": "6b1015441445b104dfe20686",
+      "company": "TRUECar, Inc.",
+      "title": "Staff Product Manager",
+      "locations": [
+        "Hybrid (Santa Monica, CA)"
+      ],
+      "countries": null,
+      "remote_friendly": true,
+      "salary": {
+        "annual_min": 170000,
+        "annual_max": 200000,
+        "currency": "USD",
+        "band": "150k-200k",
+        "min": 170000.0,
+        "max": 200000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-12-02T00:10:51.603",
+      "last_checked_at": "2026-12-03T00:55:44.327",
+      "apply_url": "https://ats.rippling.com/truecar/jobs/ed8e2468-915a-4169-a134-fe9cbfbc716f",
+      "job_url": "https://jobsglitch.com/jobs/6b1015441445b104dfe20686",
+      "source": "rippling"
+    },
     {
       "id": "6b0f523a7f80881422b6380e",
       "company": "Anthropic",
@@ -24,7 +670,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-01T23:01:30.000",
-      "last_checked_at": "2026-12-01T23:03:25.302",
+      "last_checked_at": "2026-12-03T02:01:32.040",
       "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5497327008",
       "job_url": "https://jobsglitch.com/jobs/6b0f523a7f80881422b6380e",
       "source": "greenhouse"
@@ -51,7 +697,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-01T22:16:22.000",
-      "last_checked_at": "2026-12-02T00:44:26.507",
+      "last_checked_at": "2026-12-03T03:18:59.219",
       "apply_url": "https://job-boards.greenhouse.io/thenewyorktimes/jobs/4759536005",
       "job_url": "https://jobsglitch.com/jobs/6b0f69eacd9baf68ca157e7d",
       "source": "greenhouse"
@@ -78,7 +724,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-01T22:10:35.227",
-      "last_checked_at": "2026-12-02T02:15:27.304",
+      "last_checked_at": "2026-12-03T06:46:33.048",
       "apply_url": "https://jobs.ashbyhq.com/salient/da38c4cf-8a45-4af6-9a95-c4ba1a3f07e1",
       "job_url": "https://jobsglitch.com/jobs/6b0f7f3fcd9baf68ca1d214f",
       "source": "ashby"
@@ -105,7 +751,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-01T20:28:51.000",
-      "last_checked_at": "2026-12-01T21:08:11.443",
+      "last_checked_at": "2026-12-03T03:13:08.446",
       "apply_url": "https://www.zoominfo.com/careers?gh_jid=8963057002",
       "job_url": "https://jobsglitch.com/jobs/6b0f373b7f80881422af4821",
       "source": "greenhouse"
@@ -132,7 +778,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-01T19:45:52.000",
-      "last_checked_at": "2026-12-01T21:23:55.590",
+      "last_checked_at": "2026-12-03T02:07:50.011",
       "apply_url": "https://job-boards.greenhouse.io/morganmorganjobsapplynow/jobs/6276022004",
       "job_url": "https://jobsglitch.com/jobs/6b0f3aea7f80881422b04e4e",
       "source": "greenhouse"
@@ -159,7 +805,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-01T19:37:10.711",
-      "last_checked_at": "2026-12-01T22:18:01.993",
+      "last_checked_at": "2026-12-03T06:33:32.979",
       "apply_url": "https://jobs.ashbyhq.com/tin-can/4a775550-6786-4163-81a9-4442a74c3142",
       "job_url": "https://jobsglitch.com/jobs/6b0f47997f80881422b3bbdd",
       "source": "ashby"
@@ -186,7 +832,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-01T19:30:04.352",
-      "last_checked_at": "2026-12-02T01:08:06.631",
+      "last_checked_at": "2026-12-02T19:08:24.051",
       "apply_url": "https://jobs.ashbyhq.com/Gravity/50ef1044-20b8-4def-83c0-f2389fe3007c",
       "job_url": "https://jobsglitch.com/jobs/6b0f6f76cd9baf68ca175d38",
       "source": "ashby"
@@ -213,7 +859,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-01T19:18:16.000",
-      "last_checked_at": "2026-12-01T20:18:38.676",
+      "last_checked_at": "2026-12-02T23:36:23.298",
       "apply_url": "https://job-boards.greenhouse.io/thetradedesk/jobs/5313394007",
       "job_url": "https://jobsglitch.com/jobs/6b0f2b9e7f80881422abfd3e",
       "source": "greenhouse"
@@ -240,7 +886,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-01T19:03:10.595",
-      "last_checked_at": "2026-12-01T21:29:25.613",
+      "last_checked_at": "2026-12-03T00:37:48.989",
       "apply_url": "https://jobs.ashbyhq.com/openai/7f925a0c-c808-40ab-8daf-bbd5ea2aae2b",
       "job_url": "https://jobsglitch.com/jobs/6b0f3c357f80881422b0b181",
       "source": "ashby"
@@ -267,7 +913,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-01T19:02:37.321",
-      "last_checked_at": "2026-12-01T21:29:25.613",
+      "last_checked_at": "2026-12-03T00:37:48.989",
       "apply_url": "https://jobs.ashbyhq.com/openai/c33c271c-bb15-4b26-b63c-180a23e1d0f1",
       "job_url": "https://jobsglitch.com/jobs/6b0f3c357f80881422b0b180",
       "source": "ashby"
@@ -294,7 +940,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-01T17:48:53.000",
-      "last_checked_at": "2026-12-01T19:07:39.486",
+      "last_checked_at": "2026-12-02T23:38:13.309",
       "apply_url": "https://job-boards.greenhouse.io/formic/jobs/4733081006",
       "job_url": "https://jobsglitch.com/jobs/6b0f1afa7f80881422a61b74",
       "source": "greenhouse"
@@ -321,7 +967,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-01T17:19:58.847",
-      "last_checked_at": "2026-12-01T18:51:54.685",
+      "last_checked_at": "2026-12-02T20:32:57.638",
       "apply_url": "https://jobs.ashbyhq.com/temporal/58be355a-2a80-427f-9e70-e9233cabdc80",
       "job_url": "https://jobsglitch.com/jobs/6b0f174a7f80881422a4191b",
       "source": "ashby"
@@ -349,7 +995,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-01T17:06:34.673",
-      "last_checked_at": "2026-12-01T22:46:55.325",
+      "last_checked_at": "2026-12-03T02:46:16.660",
       "apply_url": "https://jobs.ashbyhq.com/spoton/ef64cdd7-11ef-4d06-aa3d-a6497a1d3b50",
       "job_url": "https://jobsglitch.com/jobs/6b0f4e5f7f80881422b55e69",
       "source": "ashby"
@@ -376,7 +1022,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-01T16:45:25.000",
-      "last_checked_at": "2026-12-01T23:03:15.467",
+      "last_checked_at": "2026-12-03T01:22:56.054",
       "apply_url": "https://job-boards.greenhouse.io/8451/jobs/8967073002",
       "job_url": "https://jobsglitch.com/jobs/6b0f52337f80881422b6374d",
       "source": "greenhouse"
@@ -403,7 +1049,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-01T16:33:59.333",
-      "last_checked_at": "2026-12-01T18:34:24.584",
+      "last_checked_at": "2026-12-02T23:59:35.256",
       "apply_url": "https://jobs.ashbyhq.com/kraken.com/1a3501bf-c541-45ae-907f-c326dd18a7e7",
       "job_url": "https://jobsglitch.com/jobs/6b0f13307f80881422a1b7fb",
       "source": "ashby"
@@ -428,7 +1074,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-01T16:09:16.523",
-      "last_checked_at": "2026-12-01T19:31:15.661",
+      "last_checked_at": "2026-12-03T00:17:35.117",
       "apply_url": "https://jobs.ashbyhq.com/ascertain/e6be1760-d17e-4270-bd0b-1194926c56f7",
       "job_url": "https://jobsglitch.com/jobs/6b0f20837f80881422a8f1e6",
       "source": "ashby"
@@ -455,7 +1101,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-01T15:56:02.000",
-      "last_checked_at": "2026-12-01T21:54:41.194",
+      "last_checked_at": "2026-12-02T23:25:12.028",
       "apply_url": "https://job-boards.greenhouse.io/flex/jobs/4759531005",
       "job_url": "https://jobsglitch.com/jobs/6b0f42207f80881422b26a7c",
       "source": "greenhouse"
@@ -482,7 +1128,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-01T14:50:36.598",
-      "last_checked_at": "2026-12-01T16:07:44.580",
+      "last_checked_at": "2026-12-02T21:45:54.309",
       "apply_url": "https://jobs.ashbyhq.com/claritypay/59167f7f-0f9c-4214-bb7a-1596b959bde9",
       "job_url": "https://jobsglitch.com/jobs/6b0ef0d07f808814229287b2",
       "source": "ashby"
@@ -510,7 +1156,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-01T14:04:59.588",
-      "last_checked_at": "2026-12-01T18:14:26.933",
+      "last_checked_at": "2026-12-03T00:15:41.109",
       "apply_url": "https://ats.rippling.com/pdwcareers/jobs/40259459-2f41-44ce-9821-45e9217e3ef3",
       "job_url": "https://jobsglitch.com/jobs/6b0f0e827f808814229f8d0d",
       "source": "rippling"
@@ -535,7 +1181,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-01T12:52:34.576",
-      "last_checked_at": "2026-12-02T00:52:46.500",
+      "last_checked_at": "2026-12-02T18:52:52.615",
       "apply_url": "https://coforma.pinpointhq.com/en/postings/617d2472-14b7-4a9f-9bf8-f7c9cf89e5ce",
       "job_url": "https://jobsglitch.com/jobs/6b0ec31203c50d0f5b3501f9",
       "source": "pinpoint"
@@ -562,7 +1208,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-01T12:34:32.000",
-      "last_checked_at": "2026-12-01T14:59:01.438",
+      "last_checked_at": "2026-12-02T21:07:59.905",
       "apply_url": "https://job-boards.greenhouse.io/planetlabs/jobs/8429119",
       "job_url": "https://jobsglitch.com/jobs/6b0ee0b57f808814228b79e6",
       "source": "greenhouse"
@@ -589,7 +1235,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-01T12:34:30.000",
-      "last_checked_at": "2026-12-01T14:59:01.438",
+      "last_checked_at": "2026-12-02T21:07:59.905",
       "apply_url": "https://job-boards.greenhouse.io/planetlabs/jobs/8429118",
       "job_url": "https://jobsglitch.com/jobs/6b0ee0b47f808814228b79e0",
       "source": "greenhouse"
@@ -616,7 +1262,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-01T12:34:28.000",
-      "last_checked_at": "2026-12-01T14:59:01.438",
+      "last_checked_at": "2026-12-02T21:07:59.905",
       "apply_url": "https://job-boards.greenhouse.io/planetlabs/jobs/8429117",
       "job_url": "https://jobsglitch.com/jobs/6b0ee0b57f808814228b79e2",
       "source": "greenhouse"
@@ -643,7 +1289,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-01T10:45:27.000",
-      "last_checked_at": "2026-12-01T16:25:48.225",
+      "last_checked_at": "2026-12-02T07:26:09.377",
       "apply_url": "https://careers.voortman.net/o/junior-product-manager-logicsteel",
       "job_url": "https://jobsglitch.com/jobs/6b0ef50c7f8088142294887f",
       "source": "recruitee"
@@ -670,7 +1316,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-01T02:18:53.708",
-      "last_checked_at": "2026-12-01T18:51:54.685",
+      "last_checked_at": "2026-12-02T20:32:57.638",
       "apply_url": "https://jobs.ashbyhq.com/temporal/0f368e95-bd64-45ab-b72d-2e77d469cc0e",
       "job_url": "https://jobsglitch.com/jobs/6b0e677802b6faef74404dc5",
       "source": "ashby"
@@ -699,7 +1345,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-30T23:39:23.147",
-      "last_checked_at": "2026-12-01T14:42:03.600",
+      "last_checked_at": "2026-12-02T20:42:17.190",
       "apply_url": "https://jobs.gem.com/casap/am9icG9zdDpt_4E2gf8Uo62S1eToq59M",
       "job_url": "https://jobsglitch.com/jobs/6b0edcbb03c50d0f5b43d61b",
       "source": "gem"
@@ -726,7 +1372,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-30T20:57:46.000",
-      "last_checked_at": "2026-12-01T18:23:05.897",
+      "last_checked_at": "2026-12-02T23:07:04.810",
       "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8357828",
       "job_url": "https://jobsglitch.com/jobs/6b0e277ae612ad60d20bbece",
       "source": "greenhouse"
@@ -756,7 +1402,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-30T20:19:35.565",
-      "last_checked_at": "2026-12-01T17:53:51.745",
+      "last_checked_at": "2026-12-02T22:24:26.040",
       "apply_url": "https://jobs.ashbyhq.com/Rogo/6d49b403-92f7-4be1-ba04-ef62d8ec67eb",
       "job_url": "https://jobsglitch.com/jobs/6b0e1c4be612ad60d2090b3c",
       "source": "ashby"
@@ -786,7 +1432,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-30T20:17:00.526",
-      "last_checked_at": "2026-12-01T17:53:51.745",
+      "last_checked_at": "2026-12-02T22:24:26.040",
       "apply_url": "https://jobs.ashbyhq.com/Rogo/4e79d956-3dad-4874-8967-80a5a29b2e03",
       "job_url": "https://jobsglitch.com/jobs/6b0e1c4be612ad60d2090b36",
       "source": "ashby"
@@ -816,7 +1462,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-30T20:12:14.440",
-      "last_checked_at": "2026-12-01T17:53:51.745",
+      "last_checked_at": "2026-12-02T22:24:26.040",
       "apply_url": "https://jobs.ashbyhq.com/Rogo/2fe53981-d993-440f-b71e-2d9f7d6c46c6",
       "job_url": "https://jobsglitch.com/jobs/6b0e1c4be612ad60d2090b37",
       "source": "ashby"
@@ -841,7 +1487,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-30T19:03:40.000",
-      "last_checked_at": "2026-12-01T19:35:56.059",
+      "last_checked_at": "2026-12-03T03:36:30.324",
       "apply_url": "https://job-boards.greenhouse.io/roo/jobs/5491598008",
       "job_url": "https://jobsglitch.com/jobs/6b0e20d4e612ad60d20a52f1",
       "source": "greenhouse"
@@ -868,7 +1514,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-30T18:41:47.000",
-      "last_checked_at": "2026-12-01T14:31:58.378",
+      "last_checked_at": "2026-12-03T05:04:44.730",
       "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5311913007?gh_jid=5311913007",
       "job_url": "https://jobsglitch.com/jobs/6b0e2a02e612ad60d20c1b78",
       "source": "greenhouse"
@@ -895,7 +1541,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-30T17:27:24.000",
-      "last_checked_at": "2026-12-01T22:51:39.585",
+      "last_checked_at": "2026-12-02T22:55:04.896",
       "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=8397111",
       "job_url": "https://jobsglitch.com/jobs/6b0dd3a054596e22c76e1992",
       "source": "greenhouse"
@@ -920,7 +1566,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-30T16:24:05.346",
-      "last_checked_at": "2026-12-01T20:34:14.951",
+      "last_checked_at": "2026-12-03T02:34:29.211",
       "apply_url": "https://ats.rippling.com/analyte-health-careers/jobs/b412c694-df0c-4ce3-9006-76fbe966d742",
       "job_url": "https://jobsglitch.com/jobs/6b0f2f467f80881422ad0d02",
       "source": "rippling"
@@ -945,7 +1591,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-30T15:58:25.664",
-      "last_checked_at": "2026-12-01T20:34:14.951",
+      "last_checked_at": "2026-12-03T02:34:29.211",
       "apply_url": "https://ats.rippling.com/analyte-health-careers/jobs/f4c053b7-0033-46fc-80dc-27346ee0ef3a",
       "job_url": "https://jobsglitch.com/jobs/6b0f2f467f80881422ad0d03",
       "source": "rippling"
@@ -973,7 +1619,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-30T14:57:10.380",
-      "last_checked_at": "2026-12-01T17:45:20.455",
+      "last_checked_at": "2026-12-03T02:23:26.357",
       "apply_url": "https://jobs.ashbyhq.com/amber/385078d6-d32a-4522-bbf1-9c8d05563164",
       "job_url": "https://jobsglitch.com/jobs/6b0da0ffd0b87d811e00c1a6",
       "source": "ashby"
@@ -1000,7 +1646,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-30T14:53:08.000",
-      "last_checked_at": "2026-12-01T18:48:28.605",
+      "last_checked_at": "2026-12-02T22:27:40.188",
       "apply_url": "https://careers.nebius.com/?gh_jid=5054683101",
       "job_url": "https://jobsglitch.com/jobs/6b0d92bf48b463b85e5fad0c",
       "source": "greenhouse"
@@ -1027,7 +1673,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-30T14:45:19.532",
-      "last_checked_at": "2026-12-01T21:18:50.660",
+      "last_checked_at": "2026-12-03T04:24:50.197",
       "apply_url": "https://jobs.ashbyhq.com/egym/fe669a32-d45f-4eac-93ce-947244573d6b",
       "job_url": "https://jobsglitch.com/jobs/6b0dc8e354596e22c76b8fef",
       "source": "ashby"
@@ -1054,7 +1700,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-30T00:00:00.000",
-      "last_checked_at": "2026-12-01T16:15:30.034",
+      "last_checked_at": "2026-12-03T07:16:06.405",
       "apply_url": "https://cmegroup.wd1.myworkdayjobs.com/cme_careers/job/Chicago---20-S-Wacker/Manager--Product-Owner---AI-ML---Market-Insights_34853",
       "job_url": "https://jobsglitch.com/jobs/6b0ef2a17f808814229358d3",
       "source": "workday"
@@ -1081,7 +1727,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-29T18:53:15.789",
-      "last_checked_at": "2026-12-02T00:57:49.625",
+      "last_checked_at": "2026-12-03T04:56:54.926",
       "apply_url": "https://jobs.ashbyhq.com/legora/d18129f2-a51b-4569-a1c2-60b4072638b2",
       "job_url": "https://jobsglitch.com/jobs/6b0c917f109cbd87c9b735ef",
       "source": "ashby"
@@ -1108,7 +1754,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-28T13:21:13.538",
-      "last_checked_at": "2026-12-01T21:59:51.518",
+      "last_checked_at": "2026-12-03T03:37:59.101",
       "apply_url": "https://jobs.ashbyhq.com/voize/9aa32206-2cd9-4f2c-986a-dfe95220ec06",
       "job_url": "https://jobsglitch.com/jobs/6b0ae6e67b9036b43e1e3314",
       "source": "ashby"
@@ -1135,7 +1781,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-28T00:04:16.505",
-      "last_checked_at": "2026-11-30T18:58:29.314",
+      "last_checked_at": "2026-12-02T18:59:23.799",
       "apply_url": "https://jobs.ashbyhq.com/hopper/cce128ff-1f74-43cc-98e2-2410eea1f5b4",
       "job_url": "https://jobsglitch.com/jobs/6b0a6d176f603161040c6cc9",
       "source": "ashby"
@@ -1166,7 +1812,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-27T18:03:32.113",
-      "last_checked_at": "2026-11-30T23:51:48.668",
+      "last_checked_at": "2026-12-02T19:45:47.149",
       "apply_url": "https://jobs.ashbyhq.com/Jerry.ai/96f0201b-6403-4318-a47c-81e59a7f0c6c",
       "job_url": "https://jobsglitch.com/jobs/6b09de4aea6c3bd1261b4d83",
       "source": "ashby"
@@ -1191,7 +1837,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-27T18:03:15.035",
-      "last_checked_at": "2026-11-30T23:51:48.668",
+      "last_checked_at": "2026-12-02T19:45:47.149",
       "apply_url": "https://jobs.ashbyhq.com/Jerry.ai/d4f0c966-9af6-43eb-8b9c-96f4a6665ad3",
       "job_url": "https://jobsglitch.com/jobs/6b09de4aea6c3bd1261b4d82",
       "source": "ashby"
@@ -1224,7 +1870,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-27T18:02:38.236",
-      "last_checked_at": "2026-11-30T23:51:48.668",
+      "last_checked_at": "2026-12-02T19:45:47.149",
       "apply_url": "https://jobs.ashbyhq.com/Jerry.ai/d982b917-b232-4585-8944-eeac11f946ed",
       "job_url": "https://jobsglitch.com/jobs/6b09de4aea6c3bd1261b4d7c",
       "source": "ashby"
@@ -1279,7 +1925,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-27T16:42:03.065",
-      "last_checked_at": "2026-12-01T16:25:28.128",
+      "last_checked_at": "2026-12-02T21:16:01.891",
       "apply_url": "https://jobs.ashbyhq.com/n8n/e59937c7-8c6b-4023-83df-7f755accf6f7",
       "job_url": "https://jobsglitch.com/jobs/6b09faf0ea6c3bd1262088c9",
       "source": "ashby"
@@ -1306,7 +1952,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-27T15:20:27.839",
-      "last_checked_at": "2026-12-02T01:02:16.637",
+      "last_checked_at": "2026-12-02T17:02:25.772",
       "apply_url": "https://jobs.ashbyhq.com/BranchInsurance/6be411b2-fc2f-4a27-b213-9b38986aebd9",
       "job_url": "https://jobsglitch.com/jobs/6b09a939ea6c3bd12611a565",
       "source": "ashby"
@@ -1333,7 +1979,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-27T15:14:42.000",
-      "last_checked_at": "2026-12-01T14:13:40.307",
+      "last_checked_at": "2026-12-02T22:14:16.193",
       "apply_url": "https://job-boards.greenhouse.io/bloomreach/jobs/8420774",
       "job_url": "https://jobsglitch.com/jobs/6b09e315ea6c3bd1261c2b44",
       "source": "greenhouse"
@@ -1360,7 +2006,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-27T15:14:06.000",
-      "last_checked_at": "2026-12-01T14:13:40.307",
+      "last_checked_at": "2026-12-02T22:14:16.193",
       "apply_url": "https://job-boards.greenhouse.io/bloomreach/jobs/8420773",
       "job_url": "https://jobsglitch.com/jobs/6b09e315ea6c3bd1261c2b48",
       "source": "greenhouse"
@@ -1387,7 +2033,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-27T12:02:04.000",
-      "last_checked_at": "2026-11-30T22:19:22.804",
+      "last_checked_at": "2026-12-03T07:20:24.178",
       "apply_url": "https://job-boards.greenhouse.io/consensys/jobs/8399928",
       "job_url": "https://jobsglitch.com/jobs/6b097500338217d7eab39767",
       "source": "greenhouse"
@@ -1415,10 +2061,64 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-26T20:17:20.215",
-      "last_checked_at": "2026-11-30T18:58:29.314",
+      "last_checked_at": "2026-12-02T18:59:23.799",
       "apply_url": "https://jobs.ashbyhq.com/hopper/5c5f8b6b-ca9c-4347-85b3-fe7770723d8a",
       "job_url": "https://jobsglitch.com/jobs/6b08dc38a52d2379de1a2d19",
       "source": "ashby"
+    },
+    {
+      "id": "6b10c11510738c20900a44be",
+      "company": "Smile Digital Health",
+      "title": "Senior Product Manager - Remote Canada",
+      "locations": [
+        "Toronto, Ontario"
+      ],
+      "countries": [
+        "Canada"
+      ],
+      "remote_friendly": true,
+      "salary": {
+        "annual_min": null,
+        "annual_max": null,
+        "currency": "CAD",
+        "band": "100k-150k",
+        "min": 130000.0,
+        "max": 140000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-11-26T16:33:23.382",
+      "last_checked_at": "2026-12-03T01:08:37.094",
+      "apply_url": "https://jobs.lever.co/smiledigitalhealth/24fc26e6-b844-459d-8fb1-459d44ab4107",
+      "job_url": "https://jobsglitch.com/jobs/6b10c11510738c20900a44be",
+      "source": "lever"
+    },
+    {
+      "id": "6b10c11510738c20900a44c0",
+      "company": "Smile Digital Health",
+      "title": "Senior Product Manager - Remote US",
+      "locations": [
+        "Remote US"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": true,
+      "salary": {
+        "annual_min": 130000,
+        "annual_max": 140000,
+        "currency": "USD",
+        "band": "100k-150k",
+        "min": 130000.0,
+        "max": 140000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-11-26T16:32:01.617",
+      "last_checked_at": "2026-12-03T01:08:37.094",
+      "apply_url": "https://jobs.lever.co/smiledigitalhealth/8ff622cd-e6fb-4cee-a958-667f5b9b2acb",
+      "job_url": "https://jobsglitch.com/jobs/6b10c11510738c20900a44c0",
+      "source": "lever"
     },
     {
       "id": "6b0856942b36dc9c12fd0139",
@@ -1442,7 +2142,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-26T13:53:20.444",
-      "last_checked_at": "2026-12-01T18:34:24.584",
+      "last_checked_at": "2026-12-02T23:59:35.256",
       "apply_url": "https://jobs.ashbyhq.com/kraken.com/2153d50f-f1f4-4c0e-9a9d-ebb4755302ee",
       "job_url": "https://jobsglitch.com/jobs/6b0856942b36dc9c12fd0139",
       "source": "ashby"
@@ -1469,7 +2169,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-26T09:27:51.671",
-      "last_checked_at": "2026-11-30T09:30:41.719",
+      "last_checked_at": "2026-12-02T09:16:40.318",
       "apply_url": "https://join.com/companies/iscarem/16988566-industrial-product-manager",
       "job_url": "https://jobsglitch.com/jobs/6b089576023ee06405d2bed2",
       "source": "join_com"
@@ -1500,7 +2200,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-26T06:56:36.036",
-      "last_checked_at": "2026-12-01T20:29:38.354",
+      "last_checked_at": "2026-12-03T04:29:59.935",
       "apply_url": "https://jobs.ashbyhq.com/Nivoda/b397194f-02cd-45be-a61b-20c7f25ad5a2",
       "job_url": "https://jobsglitch.com/jobs/6b0856c62b36dc9c12fd0e88",
       "source": "ashby"
@@ -1527,7 +2227,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-26T06:25:23.158",
-      "last_checked_at": "2026-12-01T16:26:46.594",
+      "last_checked_at": "2026-12-02T19:27:06.639",
       "apply_url": "https://jobs.ashbyhq.com/XDOF/47d147e4-81c2-43cb-9b8f-8e2031243f2a",
       "job_url": "https://jobsglitch.com/jobs/6b0856622b36dc9c12fcf572",
       "source": "ashby"
@@ -1554,7 +2254,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-26T00:00:00.000",
-      "last_checked_at": "2026-12-01T17:52:05.786",
+      "last_checked_at": "2026-12-02T17:52:36.737",
       "apply_url": "https://upfluence.applytojob.com/apply/NScH8EAdWe/Product-Manager-Creators-Content-Payments",
       "job_url": "https://jobsglitch.com/jobs/6b08a19d023ee06405d637f4",
       "source": "jazzhr"
@@ -1585,7 +2285,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-25T22:04:32.182",
-      "last_checked_at": "2026-12-01T21:32:03.683",
+      "last_checked_at": "2026-12-02T23:36:36.768",
       "apply_url": "https://jobs.lever.co/matchgroup/eed7e4b0-43b7-47fa-9d3f-5824404c7e4d",
       "job_url": "https://jobsglitch.com/jobs/6b0e628002b6faef743f28b8",
       "source": "lever"
@@ -1612,7 +2312,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-25T20:59:42.000",
-      "last_checked_at": "2026-12-01T19:47:29.998",
+      "last_checked_at": "2026-12-02T20:53:50.489",
       "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5309775007?gh_jid=5309775007",
       "job_url": "https://jobsglitch.com/jobs/6b075d678ad6e6ea71c4f557",
       "source": "greenhouse"
@@ -1639,7 +2339,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-25T20:31:47.935",
-      "last_checked_at": "2026-12-01T18:34:24.584",
+      "last_checked_at": "2026-12-02T23:59:35.256",
       "apply_url": "https://jobs.ashbyhq.com/kraken.com/d4d961c3-f4cb-4baa-a846-be3e527bd8fa",
       "job_url": "https://jobsglitch.com/jobs/6b07649a8ad6e6ea71c6428c",
       "source": "ashby"
@@ -1666,7 +2366,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-25T20:20:52.000",
-      "last_checked_at": "2026-12-02T01:31:27.704",
+      "last_checked_at": "2026-12-03T04:38:31.881",
       "apply_url": "https://abnormal.ai/careers/jobs/8217243003?gh_jid=8217243003",
       "job_url": "https://jobsglitch.com/jobs/6b074dfb8ad6e6ea71c296d1",
       "source": "greenhouse"
@@ -1693,7 +2393,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-25T19:01:30.480",
-      "last_checked_at": "2026-11-30T19:24:15.616",
+      "last_checked_at": "2026-12-02T19:24:46.800",
       "apply_url": "https://jobs.ashbyhq.com/cloaked/d8dd4f34-e0f0-44c3-9090-3a57a50d7063",
       "job_url": "https://jobsglitch.com/jobs/6b079c148ad6e6ea71d1cdc0",
       "source": "ashby"
@@ -1720,7 +2420,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-25T17:32:33.065",
-      "last_checked_at": "2026-12-01T17:55:54.762",
+      "last_checked_at": "2026-12-03T04:27:17.510",
       "apply_url": "https://ats.rippling.com/dialogue-en/jobs/26bbd1d9-e8c1-43ec-8671-5fdadbf17a88",
       "job_url": "https://jobsglitch.com/jobs/6b0f0a2a7f808814229db4fe",
       "source": "rippling"
@@ -1750,7 +2450,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-25T15:43:48.393",
-      "last_checked_at": "2026-12-01T14:55:59.014",
+      "last_checked_at": "2026-12-02T20:56:28.659",
       "apply_url": "https://jobs.ashbyhq.com/engflow/7f64f24c-0c28-4fde-a850-77138cfb1c60",
       "job_url": "https://jobsglitch.com/jobs/6b076f138ad6e6ea71c8d40b",
       "source": "ashby"
@@ -1799,7 +2499,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-25T14:31:19.327",
-      "last_checked_at": "2026-12-01T18:57:05.181",
+      "last_checked_at": "2026-12-03T00:35:15.365",
       "apply_url": "https://jobs.ashbyhq.com/lavendo/14b08202-8018-4e12-9c0e-5db05dc5e030",
       "job_url": "https://jobsglitch.com/jobs/6b070608af399ddda2e82d14",
       "source": "ashby"
@@ -1826,7 +2526,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-25T12:02:08.250",
-      "last_checked_at": "2026-12-01T12:48:41.813",
+      "last_checked_at": "2026-12-03T00:48:56.084",
       "apply_url": "https://zincwork.pinpointhq.com/en/postings/eb2ed50d-8806-4401-b060-1e6a99b8f467",
       "job_url": "https://jobsglitch.com/jobs/6b06ce40af399ddda2dbf6d5",
       "source": "pinpoint"
@@ -1853,7 +2553,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-25T12:02:08.250",
-      "last_checked_at": "2026-12-01T12:48:41.813",
+      "last_checked_at": "2026-12-03T00:48:56.084",
       "apply_url": "https://zincwork.pinpointhq.com/en/postings/b0de125f-cc57-4e98-a623-6a336d72cbf9",
       "job_url": "https://jobsglitch.com/jobs/6b06ce40af399ddda2dbf6d7",
       "source": "pinpoint"
@@ -1880,7 +2580,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-25T09:55:44.811",
-      "last_checked_at": "2026-12-01T23:55:08.998",
+      "last_checked_at": "2026-12-03T01:50:06.548",
       "apply_url": "https://jobs.ashbyhq.com/Perk/96ed0617-c90c-44c9-bc3c-918d311f1e24",
       "job_url": "https://jobsglitch.com/jobs/6b06d6d3af399ddda2ddedfc",
       "source": "ashby"
@@ -1909,7 +2609,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-25T08:59:11.000",
-      "last_checked_at": "2026-12-01T16:24:28.745",
+      "last_checked_at": "2026-12-02T16:24:35.320",
       "apply_url": "https://thecodest.recruitee.com/o/senior-product-manager-3",
       "job_url": "https://jobsglitch.com/jobs/6b0887b6023ee06405cd7347",
       "source": "recruitee"
@@ -1936,7 +2636,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-25T02:13:56.134",
-      "last_checked_at": "2026-12-01T16:07:14.833",
+      "last_checked_at": "2026-12-03T00:30:15.293",
       "apply_url": "https://jobs.ashbyhq.com/opusclip/17808b7b-9fab-4794-bb0c-a9ff6664982f",
       "job_url": "https://jobsglitch.com/jobs/6b06628a13303eeba9918a3e",
       "source": "ashby"
@@ -1963,7 +2663,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-25T01:41:20.094",
-      "last_checked_at": "2026-12-01T16:07:14.833",
+      "last_checked_at": "2026-12-03T00:30:15.293",
       "apply_url": "https://jobs.ashbyhq.com/opusclip/4c7fe843-8159-41c7-84b0-e809b19357df",
       "job_url": "https://jobsglitch.com/jobs/6b06628a13303eeba9918a40",
       "source": "ashby"
@@ -1991,7 +2691,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-25T01:12:21.619",
-      "last_checked_at": "2026-12-01T08:14:40.589",
+      "last_checked_at": "2026-12-02T16:37:44.337",
       "apply_url": "https://jobs.ashbyhq.com/Valon/8751c93c-2db5-4620-9184-83d3c234cda5",
       "job_url": "https://jobsglitch.com/jobs/6b06467a13303eeba98c3388",
       "source": "ashby"
@@ -2018,7 +2718,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-25T00:03:24.000",
-      "last_checked_at": "2026-12-01T19:18:57.037",
+      "last_checked_at": "2026-12-03T00:53:56.658",
       "apply_url": "https://www.coinbase.com/careers/positions/8415721?gh_jid=8415721",
       "job_url": "https://jobsglitch.com/jobs/6b062789e1f561eb4b24af6e",
       "source": "greenhouse"
@@ -2045,7 +2745,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-24T23:21:55.655",
-      "last_checked_at": "2026-12-02T00:57:18.711",
+      "last_checked_at": "2026-12-03T03:43:59.751",
       "apply_url": "https://jobs.ashbyhq.com/hims-and-hers/aac209a3-493c-4e90-b1e6-d7437a54bd1b",
       "job_url": "https://jobsglitch.com/jobs/6b0f6ceecd9baf68ca166e42",
       "source": "ashby"
@@ -2072,7 +2772,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-24T22:56:17.106",
-      "last_checked_at": "2026-11-30T23:57:17.623",
+      "last_checked_at": "2026-12-02T20:27:44.888",
       "apply_url": "https://jobs.ashbyhq.com/stack-ai/1470e145-7c97-457a-86fc-b41bff881fe7",
       "job_url": "https://jobsglitch.com/jobs/6b0623e3e1f561eb4b23b570",
       "source": "ashby"
@@ -2099,10 +2799,35 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-24T22:48:44.002",
-      "last_checked_at": "2026-12-02T02:32:09.450",
+      "last_checked_at": "2026-12-02T18:02:45.112",
       "apply_url": "https://jobs.lever.co/matchgroup/6f9a93c5-1792-4def-bb24-c5651687a8a0",
       "job_url": "https://jobsglitch.com/jobs/6b0671b3b9a4655bbcc8a396",
       "source": "lever"
+    },
+    {
+      "id": "6b1087a4bbdea8a71e7cf102",
+      "company": "Routeware, Inc.",
+      "title": "Product Manager",
+      "locations": [
+        "Remote (United States)"
+      ],
+      "countries": null,
+      "remote_friendly": true,
+      "salary": {
+        "annual_min": 90000,
+        "annual_max": 100000,
+        "currency": "USD",
+        "band": "75k-100k",
+        "min": 90000.0,
+        "max": 100000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-11-24T21:50:20.872",
+      "last_checked_at": "2026-12-02T21:03:32.272",
+      "apply_url": "https://ats.rippling.com/routeware-careers/jobs/44570914-9db4-4e55-b0f3-5650924a5e1b",
+      "job_url": "https://jobsglitch.com/jobs/6b1087a4bbdea8a71e7cf102",
+      "source": "rippling"
     },
     {
       "id": "6b062f8ce1f561eb4b26d989",
@@ -2126,7 +2851,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-24T21:47:36.000",
-      "last_checked_at": "2026-12-01T14:22:45.460",
+      "last_checked_at": "2026-12-03T05:53:04.084",
       "apply_url": "https://careers.formlabs.com/job/8415364/apply/?gh_jid=8415364",
       "job_url": "https://jobsglitch.com/jobs/6b062f8ce1f561eb4b26d989",
       "source": "greenhouse"
@@ -2153,7 +2878,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-24T21:45:10.000",
-      "last_checked_at": "2026-12-01T20:24:45.140",
+      "last_checked_at": "2026-12-02T22:20:37.831",
       "apply_url": "https://job-boards.greenhouse.io/fanaticscommerce/jobs/4511347009",
       "job_url": "https://jobsglitch.com/jobs/6b06249be1f561eb4b240a9f",
       "source": "greenhouse"
@@ -2180,7 +2905,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-24T21:44:58.000",
-      "last_checked_at": "2026-12-01T14:22:45.460",
+      "last_checked_at": "2026-12-03T05:53:04.084",
       "apply_url": "https://careers.formlabs.com/job/8415340/apply/?gh_jid=8415340",
       "job_url": "https://jobsglitch.com/jobs/6b062f8be1f561eb4b26d980",
       "source": "greenhouse"
@@ -2207,7 +2932,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-24T18:57:09.000",
-      "last_checked_at": "2026-12-02T02:22:58.656",
+      "last_checked_at": "2026-12-02T17:47:50.793",
       "apply_url": "https://www.netskope.com/company/careers/open-positions/?gh_jid=8414818",
       "job_url": "https://jobsglitch.com/jobs/6b061e76e1f561eb4b21d3f5",
       "source": "greenhouse"
@@ -2234,7 +2959,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-24T18:14:33.499",
-      "last_checked_at": "2026-12-01T13:24:57.030",
+      "last_checked_at": "2026-12-02T19:25:16.249",
       "apply_url": "https://jobs.ashbyhq.com/fin/cfee7b88-324b-4244-8f06-f4d18d202f53",
       "job_url": "https://jobsglitch.com/jobs/6b06194de1f561eb4b201d6f",
       "source": "ashby"
@@ -2261,7 +2986,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-24T17:50:39.203",
-      "last_checked_at": "2026-12-01T14:42:22.491",
+      "last_checked_at": "2026-12-03T07:05:44.009",
       "apply_url": "https://jobs.ashbyhq.com/Commure/230aba3f-d905-45a9-8d38-a05716e9fbbf",
       "job_url": "https://jobsglitch.com/jobs/6b061439e1f561eb4b1eb8dd",
       "source": "ashby"
@@ -2288,7 +3013,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-24T17:10:21.000",
-      "last_checked_at": "2026-12-01T18:33:33.182",
+      "last_checked_at": "2026-12-02T22:33:56.290",
       "apply_url": "https://boards.greenhouse.io/zuora/jobs/8393185?gh_jid=8393185",
       "job_url": "https://jobsglitch.com/jobs/6b05e986e1f561eb4b14cc35",
       "source": "greenhouse"
@@ -2315,7 +3040,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-24T15:24:33.000",
-      "last_checked_at": "2026-12-01T16:46:38.576",
+      "last_checked_at": "2026-12-02T10:46:50.918",
       "apply_url": "https://join.allego.eu/o/product-manager-ev-charging-stations",
       "job_url": "https://jobsglitch.com/jobs/6b05c607e1f561eb4b0a6aae",
       "source": "recruitee"
@@ -2342,7 +3067,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-24T14:11:28.000",
-      "last_checked_at": "2026-12-01T17:03:29.535",
+      "last_checked_at": "2026-12-03T01:03:56.694",
       "apply_url": "https://www.dotmatics.com/jobs/apply?gh_jid=4752582005",
       "job_url": "https://jobsglitch.com/jobs/6b05e5e3e1f561eb4b14145c",
       "source": "greenhouse"
@@ -2369,7 +3094,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-24T10:38:33.000",
-      "last_checked_at": "2026-12-01T17:19:59.850",
+      "last_checked_at": "2026-12-03T05:20:20.282",
       "apply_url": "https://hubvisory.recruitee.com/o/product-manager-ia-data-hf",
       "job_url": "https://jobsglitch.com/jobs/6b098883338217d7eab67838",
       "source": "recruitee"
@@ -2396,7 +3121,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-24T04:20:46.360",
-      "last_checked_at": "2026-11-30T18:41:42.386",
+      "last_checked_at": "2026-12-02T20:42:26.587",
       "apply_url": "https://jobs.ashbyhq.com/Brodie%20Rec%20League/b1ffdcae-098f-4155-8f81-2088a4e8b685",
       "job_url": "https://jobsglitch.com/jobs/6b0558b9e1f561eb4bfae7e0",
       "source": "ashby"
@@ -2423,7 +3148,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-23T19:46:42.000",
-      "last_checked_at": "2026-12-02T00:37:26.555",
+      "last_checked_at": "2026-12-03T04:36:32.555",
       "apply_url": "https://job-boards.greenhouse.io/thetradedesk/jobs/5306802007",
       "job_url": "https://jobsglitch.com/jobs/6b04db4a535f54e954c5a011",
       "source": "greenhouse"
@@ -2450,7 +3175,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-23T19:07:33.000",
-      "last_checked_at": "2026-12-01T16:10:35.412",
+      "last_checked_at": "2026-12-03T01:06:06.070",
       "apply_url": "https://job-boards.greenhouse.io/constantcontact/jobs/8384239",
       "job_url": "https://jobsglitch.com/jobs/6b04c87a535f54e954c10a44",
       "source": "greenhouse"
@@ -2477,10 +3202,37 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-23T18:39:51.239",
-      "last_checked_at": "2026-11-30T15:57:54.688",
+      "last_checked_at": "2026-12-02T19:58:42.224",
       "apply_url": "https://jobs.ashbyhq.com/Perchwell/82b3a03a-eeae-4fe4-8399-f3830deda105",
       "job_url": "https://jobsglitch.com/jobs/6b04997e535f54e954b779cd",
       "source": "ashby"
+    },
+    {
+      "id": "6b0df426e612ad60d202f088",
+      "company": "NPR",
+      "title": "Associate Product Manager, AI Network Initiatives",
+      "locations": [
+        "New York, United States; Washington, District of Columbia, United States"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": null,
+      "salary": {
+        "annual_min": 96531,
+        "annual_max": 109216,
+        "currency": "USD",
+        "band": "75k-100k",
+        "min": 96531.14,
+        "max": 109216.12,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-11-23T17:08:50.000",
+      "last_checked_at": "2026-12-02T20:20:37.510",
+      "apply_url": "https://job-boards.greenhouse.io/nationalpublicradioinc/jobs/4752269005",
+      "job_url": "https://jobsglitch.com/jobs/6b0df426e612ad60d202f088",
+      "source": "greenhouse"
     },
     {
       "id": "6b098883338217d7eab6783a",
@@ -2504,7 +3256,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-23T17:02:31.000",
-      "last_checked_at": "2026-12-01T17:19:59.850",
+      "last_checked_at": "2026-12-03T05:20:20.282",
       "apply_url": "https://hubvisory.recruitee.com/o/product-manager-fh-4",
       "job_url": "https://jobsglitch.com/jobs/6b098883338217d7eab6783a",
       "source": "recruitee"
@@ -2531,7 +3283,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-23T12:58:25.432",
-      "last_checked_at": "2026-12-01T20:11:21.317",
+      "last_checked_at": "2026-12-03T04:11:51.803",
       "apply_url": "https://jobs.lever.co/smarsh/2d5ba0aa-59f0-4d19-a5bd-27e7cb15a6d6",
       "job_url": "https://jobsglitch.com/jobs/6b05a8e8e1f561eb4b044ec9",
       "source": "lever"
@@ -2558,7 +3310,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-23T05:01:41.204",
-      "last_checked_at": "2026-12-01T13:54:58.669",
+      "last_checked_at": "2026-12-02T21:47:54.261",
       "apply_url": "https://jobs.ashbyhq.com/assembledhq/23f7307a-69c0-40b1-a54f-49b1f18762bb",
       "job_url": "https://jobsglitch.com/jobs/6b045ab6992725a58fa7a209",
       "source": "ashby"
@@ -2585,7 +3337,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-23T02:06:39.254",
-      "last_checked_at": "2026-12-01T19:52:00.105",
+      "last_checked_at": "2026-12-02T19:28:01.245",
       "apply_url": "https://jobs.ashbyhq.com/airwallex/345ac70c-c7ce-452c-92e4-5c792b8c0faa",
       "job_url": "https://jobsglitch.com/jobs/6b03acca31087af55ecbcc70",
       "source": "ashby"
@@ -2612,7 +3364,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-18T15:27:47.284",
-      "last_checked_at": "2026-12-01T13:34:49.683",
+      "last_checked_at": "2026-12-03T01:36:06.215",
       "apply_url": "https://reveleer.breezy.hr/p/403539da7f1b-director-ai-product-management",
       "job_url": "https://jobsglitch.com/jobs/6aff6922ef67776c32d6bf40",
       "source": "breezyhr"
@@ -2639,7 +3391,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-16T21:15:37.000",
-      "last_checked_at": "2026-12-01T21:44:51.595",
+      "last_checked_at": "2026-12-03T01:52:26.835",
       "apply_url": "https://job-boards.greenhouse.io/onetrust/jobs/8394217",
       "job_url": "https://jobsglitch.com/jobs/6afba30560e7e1f87630a8ec",
       "source": "greenhouse"
@@ -2666,7 +3418,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-16T21:11:23.000",
-      "last_checked_at": "2026-12-01T21:44:51.595",
+      "last_checked_at": "2026-12-03T01:52:26.835",
       "apply_url": "https://job-boards.greenhouse.io/onetrust/jobs/8328582",
       "job_url": "https://jobsglitch.com/jobs/6afba30560e7e1f87630a8ed",
       "source": "greenhouse"
@@ -2691,7 +3443,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-15T16:58:04.519",
-      "last_checked_at": "2026-12-01T15:57:44.062",
+      "last_checked_at": "2026-12-02T20:28:05.467",
       "apply_url": "https://jobs.ashbyhq.com/sunset/0793731f-4997-46ea-ad5e-2f4134520a1e",
       "job_url": "https://jobsglitch.com/jobs/6afa8d7064d46c1ef1fee527",
       "source": "ashby"
@@ -2744,7 +3496,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-10T22:25:44.672",
-      "last_checked_at": "2026-12-01T15:12:01.119",
+      "last_checked_at": "2026-12-02T21:39:13.108",
       "apply_url": "https://jobs.lever.co/spotify/1a1c0754-29b1-4651-a399-3c078866b9d0",
       "job_url": "https://jobsglitch.com/jobs/6afb932460e7e1f8762bad4c",
       "source": "lever"
@@ -2773,66 +3525,10 @@
         "is_estimated": false
       },
       "posted_at": "2026-11-06T20:16:25.000",
-      "last_checked_at": "2026-12-01T23:44:18.285",
+      "last_checked_at": "2026-12-02T19:10:16.163",
       "apply_url": "https://jobs.smartrecruiters.com/FortuneBrands/744000160293929-director-product-management-showroom",
       "job_url": "https://jobsglitch.com/jobs/6af2e3ea6b99b4e4b3967cba",
       "source": "smartrecruiters"
-    },
-    {
-      "id": "6af521116b99b4e4b3c29afc",
-      "company": "NVIDIA",
-      "title": "Director, Product Management – AI Networking Spectrum HW",
-      "locations": [
-        "US, CA, Santa Clara",
-        "United States of America"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote_friendly": false,
-      "salary": {
-        "annual_min": 272000,
-        "annual_max": 425500,
-        "currency": "USD",
-        "band": "200k+",
-        "min": 272000.0,
-        "max": 425500.0,
-        "period": "yearly",
-        "is_estimated": false
-      },
-      "posted_at": "2026-11-02T03:35:14.889",
-      "last_checked_at": "2026-12-01T12:35:16.163",
-      "apply_url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Director--Product-Management---AI-Networking-Spectrum-X_JR2019242",
-      "job_url": "https://jobsglitch.com/jobs/6af521116b99b4e4b3c29afc",
-      "source": "workday"
-    },
-    {
-      "id": "6af521106b99b4e4b3c298a0",
-      "company": "NVIDIA",
-      "title": "Director, Product Management - Nemotron",
-      "locations": [
-        "US, CA, Santa Clara",
-        "United States of America"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote_friendly": false,
-      "salary": {
-        "annual_min": 272000,
-        "annual_max": 425500,
-        "currency": "USD",
-        "band": "200k+",
-        "min": 272000.0,
-        "max": 425500.0,
-        "period": "yearly",
-        "is_estimated": false
-      },
-      "posted_at": "2026-11-02T03:34:13.077",
-      "last_checked_at": "2026-12-01T12:35:16.163",
-      "apply_url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Director--Product-Management---Nemotron_JR2027072-2",
-      "job_url": "https://jobsglitch.com/jobs/6af521106b99b4e4b3c298a0",
-      "source": "workday"
     }
   ]
 }
